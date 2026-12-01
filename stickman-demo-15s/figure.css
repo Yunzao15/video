@@ -1,0 +1,13 @@
+/* Clean 2D Stickman & Mystery Cutaway styling */
+.sm-svg{display:block;width:100%;height:100%;background:#0c0f16}
+.sm-halo{fill:none;stroke:#090b10;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}
+.sm-limb{fill:none;stroke:#f4f6fb;stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round}
+.sm-head-fill{fill:#f4f6fb;stroke:#090b10;stroke-width:3.5}
+.sm-eye{fill:#0c0f16}
+.sm-brow{fill:none;stroke:#0c0f16;stroke-width:2.6;stroke-linecap:round}
+.sm-flash-body{fill:#3b4252;stroke:#090b10;stroke-width:2}
+.sm-flash-lens{fill:#ffe885}
+.sm-comic{font:900 32px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;fill:#ffe259;stroke:#090b10;stroke-width:5;paint-order:stroke fill}
+.sm-comic.danger{fill:#ff4d3b}
+.sm-ripple{fill:none;stroke:#ffe259;stroke-width:2.5;stroke-linecap:round}
+.sm-steam{fill:none;stroke:#eef2ff;stroke-linecap:round}

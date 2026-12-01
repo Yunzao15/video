@@ -1,0 +1,20 @@
+{
+  "name": "Anatomy & Stickman Video Renderer",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg chromium && pip3 install --no-cache-dir numpy edge-tts",
+  "remoteEnv": {
+    "CHROME_PATH": "/usr/bin/chromium"
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  }
+}

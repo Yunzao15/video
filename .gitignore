@@ -1,3 +1,17 @@
-/bunker-misteri-90s
-/mcb-45s
-/stickman-demo-15s
+# Rendered videos, audio intermediates, and preview shots
+*.mp4
+*.wav
+*.mp3
+shots/
+out/
+
+# Generated HTML outputs (rebuilt via node build.mjs)
+*/film/film.html
+*/film/timeline.json
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

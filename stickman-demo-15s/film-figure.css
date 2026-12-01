@@ -1,0 +1,43 @@
+/* Full-screen 9:16 stage without top title or telemetry HUD */
+.film.iso-plate{background:#0c0f16;--anatomy-card:#0c0f16}
+.film.iso-plate .film-top,.film.iso-plate .film-readout{display:none !important}
+.film.iso-plate .film-stage{left:0;top:0;width:540px;height:960px}
+.film.iso-plate .film-stage>svg{width:540px;height:960px}
+.film.iso-plate .film-caption{left:40px;right:48px;top:655px}
+
+/* Subtitles: NO background box — pure bold text with crisp black outline & shadow */
+.film.iso-plate .film-caption .film-pill{
+  background:transparent;
+  box-shadow:none;
+  padding:0;
+  border-radius:0;
+  color:rgba(225,228,238,0.72);
+  -webkit-text-stroke:5.5px #07090d;
+  paint-order:stroke fill;
+  text-shadow:0 3px 12px rgba(0,0,0,0.95);
+}
+.film.iso-plate .film-caption .film-word{
+  background:transparent;
+  box-shadow:none;
+  padding:0 2.5px;
+  margin:0;
+  display:inline-block;
+}
+.film.iso-plate .film-caption .film-word.past{color:#ffffff}
+.film.iso-plate .film-caption .film-word.on{
+  background:transparent;
+  box-shadow:none;
+  color:#ffe259;
+  transform:scale(1.07);
+  text-shadow:0 0 14px rgba(255,215,75,0.55),0 3px 12px rgba(0,0,0,0.98);
+}
+
+.film.iso-plate .film-stamp{
+  font-size:56px;
+  color:#ffe259;
+  -webkit-text-stroke:6px #07090d;
+  text-shadow:0 5px 0 #07090d;
+}
+.film.iso-plate .film-stamp[data-kind="danger"]{
+  color:#ff4c3b;
+}

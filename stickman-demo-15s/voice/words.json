@@ -1,0 +1,199 @@
+{
+  "b0": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 5.041,
+    "words": [
+      {
+        "word": "Malam",
+        "start": 0.1,
+        "end": 0.465
+      },
+      {
+        "word": "itu",
+        "start": 0.488,
+        "end": 0.706
+      },
+      {
+        "word": "aku",
+        "start": 0.72,
+        "end": 0.939
+      },
+      {
+        "word": "jalan",
+        "start": 0.953,
+        "end": 1.318
+      },
+      {
+        "word": "di",
+        "start": 1.341,
+        "end": 1.487
+      },
+      {
+        "word": "ruang",
+        "start": 1.496,
+        "end": 1.861
+      },
+      {
+        "word": "tamu,",
+        "start": 1.884,
+        "end": 2.175
+      },
+      {
+        "word": "lalu",
+        "start": 2.194,
+        "end": 2.486
+      },
+      {
+        "word": "injak",
+        "start": 2.504,
+        "end": 2.869
+      },
+      {
+        "word": "karpet",
+        "start": 2.892,
+        "end": 3.329
+      },
+      {
+        "word": "merah",
+        "start": 3.357,
+        "end": 3.722
+      },
+      {
+        "word": "yang",
+        "start": 3.745,
+        "end": 4.037
+      },
+      {
+        "word": "bunyinya",
+        "start": 4.055,
+        "end": 4.639
+      },
+      {
+        "word": "kopong.",
+        "start": 4.676,
+        "end": 5.113
+      }
+    ],
+    "heard": "Malam itu aku jalan di ruang tamu, lalu injak karpet merah yang bunyinya kopong.",
+    "contiguous": true
+  },
+  "b1": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 4.114,
+    "words": [
+      {
+        "word": "Pas",
+        "start": 5.091,
+        "end": 5.338
+      },
+      {
+        "word": "kusingkap,",
+        "start": 5.354,
+        "end": 6.094
+      },
+      {
+        "word": "ternyata",
+        "start": 6.141,
+        "end": 6.8
+      },
+      {
+        "word": "ada",
+        "start": 6.842,
+        "end": 7.088
+      },
+      {
+        "word": "pintu",
+        "start": 7.104,
+        "end": 7.516
+      },
+      {
+        "word": "rahasia",
+        "start": 7.542,
+        "end": 8.118
+      },
+      {
+        "word": "ke",
+        "start": 8.154,
+        "end": 8.319
+      },
+      {
+        "word": "bawah",
+        "start": 8.329,
+        "end": 8.741
+      },
+      {
+        "word": "tanah.",
+        "start": 8.767,
+        "end": 9.178
+      }
+    ],
+    "heard": "Pas kusingkap, ternyata ada pintu rahasia ke bawah tanah.",
+    "contiguous": true
+  },
+  "b2": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 4.037,
+    "words": [
+      {
+        "word": "Dan",
+        "start": 9.205,
+        "end": 9.442
+      },
+      {
+        "word": "di",
+        "start": 9.457,
+        "end": 9.615
+      },
+      {
+        "word": "bawah",
+        "start": 9.625,
+        "end": 10.021
+      },
+      {
+        "word": "sana...",
+        "start": 10.046,
+        "end": 10.362
+      },
+      {
+        "word": "ada",
+        "start": 10.382,
+        "end": 10.619
+      },
+      {
+        "word": "radio",
+        "start": 10.635,
+        "end": 11.03
+      },
+      {
+        "word": "tua",
+        "start": 11.055,
+        "end": 11.292
+      },
+      {
+        "word": "yang",
+        "start": 11.308,
+        "end": 11.624
+      },
+      {
+        "word": "masih",
+        "start": 11.644,
+        "end": 12.039
+      },
+      {
+        "word": "menyala",
+        "start": 12.065,
+        "end": 12.618
+      },
+      {
+        "word": "sendiri.",
+        "start": 12.653,
+        "end": 13.207
+      }
+    ],
+    "heard": "Dan di bawah sana... ada radio tua yang masih menyala sendiri.",
+    "contiguous": true
+  }
+}

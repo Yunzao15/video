@@ -1,0 +1,47 @@
+{
+  "title": "Kenapa listrik jeglek kalau banyak alat nyala?",
+  "topic": "The MCB in a PLN meter box is PLN's 4 A current limiter for a 900 VA house",
+  "voice": "id-ID-ArdiNeural",
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Magic com, setrika, dispenser nyala bareng... jeglek!",
+      "caption": "Magic com, setrika, dispenser nyala bareng... jeglek!"
+    },
+    {
+      "id": "b1",
+      "tts": "Kok bisa? Kita bedah MCB di meteran PLN.",
+      "caption": "Kok bisa? Kita bedah MCB di meteran PLN."
+    },
+    {
+      "id": "b2",
+      "tts": "Rumah sembilan ratus VA dapat MCB empat ampere. Semua arus rumahmu lewat sini.",
+      "caption": "Rumah 900 VA dapat MCB 4 A. Semua arus rumahmu lewat sini."
+    },
+    {
+      "id": "b3",
+      "tts": "Ini bimetal: dua logam yang direkatkan. Kalau panas, satu sisi memuai lebih banyak, jadi bilahnya melengkung.",
+      "caption": "Ini bimetal: dua logam yang direkatkan. Kalau panas, satu sisi memuai lebih banyak, jadi bilahnya melengkung."
+    },
+    {
+      "id": "b4",
+      "tts": "Tiga alat tadi totalnya seribu dua ratus lima puluh watt. Dibagi dua ratus dua puluh volt, arusnya hampir enam ampere. Lewat batas!",
+      "caption": "Tiga alat tadi totalnya 1250 W. Dibagi 220 V: hampir 6 A. Lewat batas!"
+    },
+    {
+      "id": "b5",
+      "tts": "Bimetal makin panas, makin melengkung, dan perlahan mendorong tuas pemicu... jeglek! Pegas membuka kontak, apinya dipadamkan di sini.",
+      "caption": "Bimetal makin panas, makin melengkung, dan perlahan mendorong tuas pemicu... jeglek! Pegas membuka kontak, apinya dipadamkan di sini."
+    },
+    {
+      "id": "b6",
+      "tts": "Kalau korsleting, kumparan elektromagnetik ini langsung menyentak kontak dalam hitungan milidetik.",
+      "caption": "Kalau korsleting, kumparan elektromagnetik ini langsung menyentak kontak dalam hitungan milidetik."
+    },
+    {
+      "id": "b7",
+      "tts": "Jadi MCB jeglek itu bukan rusak. Justru dia lagi kerja nyelametin rumahmu dari bahaya kebakaran.",
+      "caption": "Jadi MCB jeglek itu bukan rusak. Justru dia lagi kerja nyelametin rumahmu dari bahaya kebakaran."
+    }
+  ]
+}

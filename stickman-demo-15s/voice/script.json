@@ -1,0 +1,21 @@
+{
+  "title": "Stickman Demo",
+  "voice": "id-ID-ArdiNeural",
+  "beats": [
+    {
+      "id": "b0",
+      "tts": "Malam itu aku jalan di ruang tamu, lalu injak karpet merah yang bunyinya kopong.",
+      "caption": "Malam itu aku jalan di ruang tamu, lalu injak karpet merah yang bunyinya kopong."
+    },
+    {
+      "id": "b1",
+      "tts": "Pas kusingkap, ternyata ada pintu rahasia ke bawah tanah.",
+      "caption": "Pas kusingkap, ternyata ada pintu rahasia ke bawah tanah."
+    },
+    {
+      "id": "b2",
+      "tts": "Dan di bawah sana... ada radio tua yang masih menyala sendiri.",
+      "caption": "Dan di bawah sana... ada radio tua yang masih menyala sendiri."
+    }
+  ]
+}

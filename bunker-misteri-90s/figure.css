@@ -1,0 +1,47 @@
+/* Material & atmosphere palette for the 2-level House + Underground Bunker isometric cutaway. */
+.iso{--bk-ink:#141418}
+
+/* Earth & Concrete cross-section */
+.mat-earth{--anatomy-shade-0:#3e332b;--anatomy-shade-1:#4c3f36;--anatomy-shade-2:#5b4b41;--anatomy-shade-3:#6b594d;--anatomy-top:#7a675a}
+.mat-concrete{--anatomy-shade-0:#7e8287;--anatomy-shade-1:#8e9297;--anatomy-shade-2:#9ea2a7;--anatomy-shade-3:#aeb2b7;--anatomy-top:#c0c4c9}
+.mat-wall{--anatomy-shade-0:#99978f;--anatomy-shade-1:#a8a69e;--anatomy-shade-2:#b7b5ad;--anatomy-shade-3:#c6c4bc;--anatomy-top:#d6d4cc}
+
+/* Living Room Wood, Rug, Sofa & Plaster */
+.mat-wood{--anatomy-shade-0:#7a4f2d;--anatomy-shade-1:#8f5e37;--anatomy-shade-2:#a46e42;--anatomy-shade-3:#b87f4f;--anatomy-top:#ca915f}
+.mat-wood-dark{--anatomy-shade-0:#4d311b;--anatomy-shade-1:#5d3c22;--anatomy-shade-2:#6e482a;--anatomy-shade-3:#7e5433;--anatomy-top:#8f623e}
+.mat-rug{--anatomy-shade-0:#7a1f24;--anatomy-shade-1:#92252b;--anatomy-shade-2:#aa2c33;--anatomy-shade-3:#bf353c;--anatomy-top:#cf4249}
+.mat-sofa{--anatomy-shade-0:#586258;--anatomy-shade-1:#687468;--anatomy-shade-2:#798679;--anatomy-shade-3:#8a978a;--anatomy-top:#9ba89b}
+.mat-plaster{--anatomy-shade-0:#bab5a8;--anatomy-shade-1:#c8c3b6;--anatomy-shade-2:#d5d0c4;--anatomy-shade-3:#e2ddd2;--anatomy-top:#ece8de}
+
+/* Metals, Brankas, Pipes, Ladder */
+.mat-iron{--anatomy-shade-0:#42464c;--anatomy-shade-1:#51565e;--anatomy-shade-2:#616770;--anatomy-shade-3:#727882;--anatomy-top:#858b95}
+.mat-rust{--anatomy-shade-0:#6e3a24;--anatomy-shade-1:#82462b;--anatomy-shade-2:#955233;--anatomy-shade-3:#a85f3c;--anatomy-top:#b96e49}
+.mat-brass{--anatomy-shade-0:#967527;--anatomy-shade-1:#aa8733;--anatomy-shade-2:#be9940;--anatomy-shade-3:#cfb052;--anatomy-top:#dfc268}
+.mat-steel{--anatomy-shade-0:#8f959e;--anatomy-shade-1:#a1a7b0;--anatomy-shade-2:#b3b9c2;--anatomy-shade-3:#c5cbd3;--anatomy-top:#d6dce3}
+
+/* Bunker Props: Radio, Tape Recorder, Mug, Paper */
+.mat-dark{--anatomy-shade-0:#24252a;--anatomy-shade-1:#2f3037;--anatomy-shade-2:#3a3c44;--anatomy-shade-3:#464852;--anatomy-top:#545662}
+.mat-ceramic{--anatomy-shade-0:#c9c5bc;--anatomy-shade-1:#d6d2c9;--anatomy-shade-2:#e2dfd7;--anatomy-shade-3:#eceae3;--anatomy-top:#f5f3ed}
+.mat-paper{--anatomy-shade-0:#cfc7b4;--anatomy-shade-1:#dcd5c3;--anatomy-shade-2:#e7e1d1;--anatomy-shade-3:#f1ece0;--anatomy-top:#f9f5eb}
+.mat-coffee{--anatomy-shade-0:#2a180d;--anatomy-shade-1:#362012;--anatomy-shade-2:#432817;--anatomy-shade-3:#51321d;--anatomy-top:#5e3b23}
+
+.mat-dark .iso-line,.mat-iron .iso-line,.mat-earth .iso-line{stroke:#141518}
+.mat-wood .iso-line,.mat-wood-dark .iso-line,.mat-rust .iso-line{stroke:#361e0e}
+.mat-rug .iso-line{stroke:#4a0e12}
+
+/* Mystery glowing elements */
+.bk-radio-screen{fill:#0e2e18;stroke:#0c1710;stroke-width:0.8}
+.bk-radio-glow{fill:#2aff76;opacity:0.85}
+.bk-radio-needle{stroke:#ff4b3a;stroke-width:1.4;vector-effect:non-scaling-stroke}
+.bk-radio-wave{fill:none;stroke:#4dff8f;stroke-width:1.1;opacity:0.85;vector-effect:non-scaling-stroke}
+.bk-fuse-led{fill:#ff3b28}
+.bk-cable-glow{fill:none;stroke:#ff7326;stroke-width:4.5;stroke-opacity:0.25;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.bk-cable-dash{fill:none;stroke:#ffae42;stroke-width:1.6;stroke-dasharray:3 5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.bk-steam{fill:none;stroke:#ffffff;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.bk-bulb-glow{fill:#ffe580;pointer-events:none}
+.bk-bulb-beam{fill:url(#bunkerBeam);pointer-events:none}
+.bk-scratch{fill:none;stroke:#2c2924;stroke-width:1.35;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.bk-ink-line{fill:none;stroke:#232836;stroke-width:0.9;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.bk-red-mark{fill:none;stroke:#c92a2a;stroke-width:1.25;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.bk-hole{fill:#18191d;stroke:none}
+.bk-footprint{fill:#18161a;opacity:0.45}

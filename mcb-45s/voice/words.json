@@ -1,0 +1,579 @@
+{
+  "b0": {
+    "file": "vo-b0.wav",
+    "offset": 0.0,
+    "duration": 4.44,
+    "words": [
+      {
+        "word": "Magic",
+        "start": 0.1,
+        "end": 0.68
+      },
+      {
+        "word": "com,",
+        "start": 0.73,
+        "end": 1.31
+      },
+      {
+        "word": "setrika,",
+        "start": 1.37,
+        "end": 1.95
+      },
+      {
+        "word": "dispenser",
+        "start": 2.0,
+        "end": 2.58
+      },
+      {
+        "word": "nyala",
+        "start": 2.64,
+        "end": 3.22
+      },
+      {
+        "word": "bareng...",
+        "start": 3.27,
+        "end": 3.85
+      },
+      {
+        "word": "jeglek!",
+        "start": 3.9,
+        "end": 4.48
+      }
+    ],
+    "heard": "Magic com, setrika, dispenser nyala bareng... jeglek!",
+    "contiguous": true
+  },
+  "b1": {
+    "file": "vo-b1.wav",
+    "offset": 0.0,
+    "duration": 4.51,
+    "words": [
+      {
+        "word": "Kok",
+        "start": 4.49,
+        "end": 5.01
+      },
+      {
+        "word": "bisa?",
+        "start": 5.05,
+        "end": 5.57
+      },
+      {
+        "word": "Kita",
+        "start": 5.62,
+        "end": 6.14
+      },
+      {
+        "word": "bedah",
+        "start": 6.18,
+        "end": 6.7
+      },
+      {
+        "word": "MCB",
+        "start": 6.74,
+        "end": 7.26
+      },
+      {
+        "word": "di",
+        "start": 7.31,
+        "end": 7.83
+      },
+      {
+        "word": "meteran",
+        "start": 7.87,
+        "end": 8.39
+      },
+      {
+        "word": "PLN.",
+        "start": 8.44,
+        "end": 8.96
+      }
+    ],
+    "heard": "Kok bisa? Kita bedah MCB di meteran PLN.",
+    "contiguous": true
+  },
+  "b2": {
+    "file": "vo-b2.wav",
+    "offset": 0.0,
+    "duration": 9.79,
+    "words": [
+      {
+        "word": "Rumah",
+        "start": 9.0,
+        "end": 9.75
+      },
+      {
+        "word": "900",
+        "start": 9.82,
+        "end": 10.57
+      },
+      {
+        "word": "VA",
+        "start": 10.63,
+        "end": 11.38
+      },
+      {
+        "word": "dapat",
+        "start": 11.45,
+        "end": 12.2
+      },
+      {
+        "word": "MCB",
+        "start": 12.26,
+        "end": 13.01
+      },
+      {
+        "word": "4",
+        "start": 13.08,
+        "end": 13.83
+      },
+      {
+        "word": "A.",
+        "start": 13.89,
+        "end": 14.64
+      },
+      {
+        "word": "Semua",
+        "start": 14.71,
+        "end": 15.46
+      },
+      {
+        "word": "arus",
+        "start": 15.53,
+        "end": 16.28
+      },
+      {
+        "word": "rumahmu",
+        "start": 16.34,
+        "end": 17.09
+      },
+      {
+        "word": "lewat",
+        "start": 17.16,
+        "end": 17.91
+      },
+      {
+        "word": "sini.",
+        "start": 17.97,
+        "end": 18.72
+      }
+    ],
+    "heard": "Rumah 900 VA dapat MCB 4 A. Semua arus rumahmu lewat sini.",
+    "contiguous": true
+  },
+  "b3": {
+    "file": "vo-b3.wav",
+    "offset": 0.0,
+    "duration": 4.96,
+    "words": [
+      {
+        "word": "Ini",
+        "start": 18.79,
+        "end": 19.08
+      },
+      {
+        "word": "bimetal:",
+        "start": 19.1,
+        "end": 19.39
+      },
+      {
+        "word": "dua",
+        "start": 19.41,
+        "end": 19.7
+      },
+      {
+        "word": "logam",
+        "start": 19.72,
+        "end": 20.01
+      },
+      {
+        "word": "yang",
+        "start": 20.03,
+        "end": 20.32
+      },
+      {
+        "word": "direkatkan.",
+        "start": 20.34,
+        "end": 20.63
+      },
+      {
+        "word": "Kalau",
+        "start": 20.65,
+        "end": 20.94
+      },
+      {
+        "word": "panas,",
+        "start": 20.96,
+        "end": 21.25
+      },
+      {
+        "word": "satu",
+        "start": 21.27,
+        "end": 21.56
+      },
+      {
+        "word": "sisi",
+        "start": 21.58,
+        "end": 21.87
+      },
+      {
+        "word": "memuai",
+        "start": 21.89,
+        "end": 22.18
+      },
+      {
+        "word": "lebih",
+        "start": 22.2,
+        "end": 22.49
+      },
+      {
+        "word": "banyak,",
+        "start": 22.51,
+        "end": 22.8
+      },
+      {
+        "word": "jadi",
+        "start": 22.82,
+        "end": 23.11
+      },
+      {
+        "word": "bilahnya",
+        "start": 23.13,
+        "end": 23.42
+      },
+      {
+        "word": "melengkung.",
+        "start": 23.44,
+        "end": 23.73
+      }
+    ],
+    "heard": "Ini bimetal: dua logam yang direkatkan. Kalau panas, satu sisi memuai lebih banyak, jadi bilahnya melengkung.",
+    "contiguous": true
+  },
+  "b4": {
+    "file": "vo-b4.wav",
+    "offset": 0.0,
+    "duration": 9.89,
+    "words": [
+      {
+        "word": "Tiga",
+        "start": 23.75,
+        "end": 24.4
+      },
+      {
+        "word": "alat",
+        "start": 24.46,
+        "end": 25.11
+      },
+      {
+        "word": "tadi",
+        "start": 25.16,
+        "end": 25.81
+      },
+      {
+        "word": "totalnya",
+        "start": 25.87,
+        "end": 26.52
+      },
+      {
+        "word": "1250",
+        "start": 26.57,
+        "end": 27.22
+      },
+      {
+        "word": "W.",
+        "start": 27.28,
+        "end": 27.93
+      },
+      {
+        "word": "Dibagi",
+        "start": 27.99,
+        "end": 28.64
+      },
+      {
+        "word": "220",
+        "start": 28.69,
+        "end": 29.34
+      },
+      {
+        "word": "V:",
+        "start": 29.4,
+        "end": 30.05
+      },
+      {
+        "word": "hampir",
+        "start": 30.11,
+        "end": 30.76
+      },
+      {
+        "word": "6",
+        "start": 30.81,
+        "end": 31.46
+      },
+      {
+        "word": "A.",
+        "start": 31.52,
+        "end": 32.17
+      },
+      {
+        "word": "Lewat",
+        "start": 32.23,
+        "end": 32.88
+      },
+      {
+        "word": "batas!",
+        "start": 32.93,
+        "end": 33.58
+      }
+    ],
+    "heard": "Tiga alat tadi totalnya 1250 W. Dibagi 220 V: hampir 6 A. Lewat batas!",
+    "contiguous": true
+  },
+  "b5": {
+    "file": "vo-b5.wav",
+    "offset": 0.0,
+    "duration": 9.21,
+    "words": [
+      {
+        "word": "Bimetal",
+        "start": 33.64,
+        "end": 34.11
+      },
+      {
+        "word": "makin",
+        "start": 34.15,
+        "end": 34.62
+      },
+      {
+        "word": "panas,",
+        "start": 34.66,
+        "end": 35.13
+      },
+      {
+        "word": "makin",
+        "start": 35.17,
+        "end": 35.64
+      },
+      {
+        "word": "melengkung,",
+        "start": 35.68,
+        "end": 36.15
+      },
+      {
+        "word": "dan",
+        "start": 36.2,
+        "end": 36.67
+      },
+      {
+        "word": "perlahan",
+        "start": 36.71,
+        "end": 37.18
+      },
+      {
+        "word": "mendorong",
+        "start": 37.22,
+        "end": 37.69
+      },
+      {
+        "word": "tuas",
+        "start": 37.73,
+        "end": 38.2
+      },
+      {
+        "word": "pemicu...",
+        "start": 38.24,
+        "end": 38.71
+      },
+      {
+        "word": "jeglek!",
+        "start": 38.76,
+        "end": 39.23
+      },
+      {
+        "word": "Pegas",
+        "start": 39.27,
+        "end": 39.74
+      },
+      {
+        "word": "membuka",
+        "start": 39.78,
+        "end": 40.25
+      },
+      {
+        "word": "kontak,",
+        "start": 40.29,
+        "end": 40.76
+      },
+      {
+        "word": "apinya",
+        "start": 40.8,
+        "end": 41.27
+      },
+      {
+        "word": "dipadamkan",
+        "start": 41.31,
+        "end": 41.78
+      },
+      {
+        "word": "di",
+        "start": 41.83,
+        "end": 42.3
+      },
+      {
+        "word": "sini.",
+        "start": 42.34,
+        "end": 42.81
+      }
+    ],
+    "heard": "Bimetal makin panas, makin melengkung, dan perlahan mendorong tuas pemicu... jeglek! Pegas membuka kontak, apinya dipadamkan di sini.",
+    "contiguous": true
+  },
+  "b6": {
+    "file": "vo-b6.wav",
+    "offset": 0.0,
+    "duration": 5.65,
+    "words": [
+      {
+        "word": "Kalau",
+        "start": 42.85,
+        "end": 43.32
+      },
+      {
+        "word": "korsleting,",
+        "start": 43.36,
+        "end": 43.83
+      },
+      {
+        "word": "kumparan",
+        "start": 43.88,
+        "end": 44.35
+      },
+      {
+        "word": "elektromagnetik",
+        "start": 44.39,
+        "end": 44.86
+      },
+      {
+        "word": "ini",
+        "start": 44.9,
+        "end": 45.37
+      },
+      {
+        "word": "langsung",
+        "start": 45.42,
+        "end": 45.89
+      },
+      {
+        "word": "menyentak",
+        "start": 45.93,
+        "end": 46.4
+      },
+      {
+        "word": "kontak",
+        "start": 46.45,
+        "end": 46.92
+      },
+      {
+        "word": "dalam",
+        "start": 46.96,
+        "end": 47.43
+      },
+      {
+        "word": "hitungan",
+        "start": 47.47,
+        "end": 47.94
+      },
+      {
+        "word": "milidetik.",
+        "start": 47.99,
+        "end": 48.46
+      }
+    ],
+    "heard": "Kalau korsleting, kumparan elektromagnetik ini langsung menyentak kontak dalam hitungan milidetik.",
+    "contiguous": true
+  },
+  "b7": {
+    "file": "vo-b7.wav",
+    "offset": 0.0,
+    "duration": 6.98,
+    "words": [
+      {
+        "word": "Jadi",
+        "start": 48.5,
+        "end": 48.93
+      },
+      {
+        "word": "MCB",
+        "start": 48.97,
+        "end": 49.4
+      },
+      {
+        "word": "jeglek",
+        "start": 49.43,
+        "end": 49.86
+      },
+      {
+        "word": "itu",
+        "start": 49.9,
+        "end": 50.33
+      },
+      {
+        "word": "bukan",
+        "start": 50.36,
+        "end": 50.79
+      },
+      {
+        "word": "rusak.",
+        "start": 50.83,
+        "end": 51.26
+      },
+      {
+        "word": "Justru",
+        "start": 51.29,
+        "end": 51.72
+      },
+      {
+        "word": "dia",
+        "start": 51.76,
+        "end": 52.19
+      },
+      {
+        "word": "lagi",
+        "start": 52.22,
+        "end": 52.65
+      },
+      {
+        "word": "kerja",
+        "start": 52.69,
+        "end": 53.12
+      },
+      {
+        "word": "nyelametin",
+        "start": 53.15,
+        "end": 53.58
+      },
+      {
+        "word": "rumahmu",
+        "start": 53.62,
+        "end": 54.05
+      },
+      {
+        "word": "dari",
+        "start": 54.08,
+        "end": 54.51
+      },
+      {
+        "word": "bahaya",
+        "start": 54.55,
+        "end": 54.98
+      },
+      {
+        "word": "kebakaran.",
+        "start": 55.01,
+        "end": 55.44
+      }
+    ],
+    "heard": "Jadi MCB jeglek itu bukan rusak. Justru dia lagi kerja nyelametin rumahmu dari bahaya kebakaran.",
+    "contiguous": true
+  }
+}

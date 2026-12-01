@@ -1,0 +1,76 @@
+/* Film-only styling & typography effects for the 90s Mystery Bunker film. */
+
+/* Override kit card/background to moody dark mystery slate while keeping crisp isometric edges */
+.film.iso-plate{background:#12141a;--anatomy-card:#12141a;--anatomy-ink:#e6e6ec;--anatomy-strong:#f5f5fa;--anatomy-muted:#8d92a0;--anatomy-text:#c4c8d4;--anatomy-faint:#2e323d;--anatomy-mid:#636978;--anatomy-red:#e64937;--anatomy-green:#39c46b;--anatomy-lit:#ffffff}
+
+/* Full-screen 9:16 stage without top title or readout HUD */
+.film.iso-plate .film-top,.film.iso-plate .film-readout{display:none !important}
+.film.iso-plate .film-stage{left:0;top:0;width:540px;height:960px}
+.film.iso-plate .film-stage>svg{width:540px;height:960px}
+.film.iso-plate .film-caption{left:44px;right:56px;top:675px}
+
+/* Subtitles: NO background box — pure bold text with crisp black outline & shadow */
+.film.iso-plate .film-caption .film-pill{
+  background:transparent;
+  box-shadow:none;
+  padding:0;
+  border-radius:0;
+  color:rgba(220,222,232,0.72);
+  -webkit-text-stroke:5.5px #090a0d;
+  paint-order:stroke fill;
+  text-shadow:0 3px 10px rgba(0,0,0,0.92),0 1px 2px #000;
+}
+.film.iso-plate .film-caption .film-word{
+  background:transparent;
+  box-shadow:none;
+  padding:0 2.5px;
+  margin:0;
+  border-radius:0;
+  display:inline-block;
+}
+.film.iso-plate .film-caption .film-word.past{
+  color:#f7f7fb;
+}
+.film.iso-plate .film-caption .film-word.on{
+  background:transparent;
+  box-shadow:none;
+  color:#ffe259;
+  transform:scale(1.07);
+  text-shadow:0 0 14px rgba(255,215,75,0.55),0 3px 10px rgba(0,0,0,0.96);
+}
+
+/* Typewriter Dossier Callout Tags */
+.film.iso-plate .film-tag{
+  font:700 15px/1 var(--anatomy-mono),monospace;
+  letter-spacing:0.09em;
+  color:#ffe259;
+  background:rgba(13,15,20,0.88);
+  border:1px solid rgba(255,226,89,0.55);
+  border-radius:4px;
+  padding:7px 11px 6px;
+  box-shadow:0 4px 14px rgba(0,0,0,0.55);
+}
+
+/* Stamps: dramatic mystery hits */
+.film.iso-plate .film-stamp{
+  font-size:58px;
+  color:#ffe259;
+  -webkit-text-stroke:6px #0c0d12;
+  text-shadow:0 5px 0 #0c0d12,0 0 22px rgba(255,210,70,0.35);
+}
+.film.iso-plate .film-stamp[data-kind="danger"]{
+  color:#ff4c3b;
+  -webkit-text-stroke:6px #0c0d12;
+  text-shadow:0 5px 0 #0c0d12,0 0 24px rgba(255,60,40,0.45);
+}
+
+/* Darkness overlay on power outage climax */
+.film.iso-plate .film-dark{
+  background:radial-gradient(ellipse 52% 36% at 52% 52%,rgba(4,6,10,0.52) 0,rgba(4,5,9,0.88) 55%,rgba(3,4,7,0.97) 100%);
+}
+.film.iso-plate [data-clock]{text-transform:none}
+
+/* Spotlight emphasis when narration focuses a part */
+.film.iso-plate .bk-svg [data-on] .iso-edge{stroke:#ffe259;stroke-width:1.6px}
+.film.iso-plate .bk-svg [data-on] .iso-top{filter:brightness(1.14)}
+

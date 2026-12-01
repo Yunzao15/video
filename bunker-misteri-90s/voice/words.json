@@ -1,0 +1,1225 @@
+{
+  "b0": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 5.548,
+    "words": [
+      {
+        "word": "Baru",
+        "start": 0.1,
+        "end": 0.394
+      },
+      {
+        "word": "tiga",
+        "start": 0.413,
+        "end": 0.706
+      },
+      {
+        "word": "hari",
+        "start": 0.725,
+        "end": 1.019
+      },
+      {
+        "word": "pindah",
+        "start": 1.038,
+        "end": 1.479
+      },
+      {
+        "word": "ke",
+        "start": 1.507,
+        "end": 1.654
+      },
+      {
+        "word": "rumah",
+        "start": 1.663,
+        "end": 2.03
+      },
+      {
+        "word": "tua",
+        "start": 2.054,
+        "end": 2.274
+      },
+      {
+        "word": "ini,",
+        "start": 2.288,
+        "end": 2.508
+      },
+      {
+        "word": "aku",
+        "start": 2.523,
+        "end": 2.743
+      },
+      {
+        "word": "sadar",
+        "start": 2.757,
+        "end": 3.124
+      },
+      {
+        "word": "ada",
+        "start": 3.148,
+        "end": 3.368
+      },
+      {
+        "word": "satu",
+        "start": 3.382,
+        "end": 3.676
+      },
+      {
+        "word": "hal",
+        "start": 3.695,
+        "end": 3.915
+      },
+      {
+        "word": "yang",
+        "start": 3.929,
+        "end": 4.223
+      },
+      {
+        "word": "janggal",
+        "start": 4.242,
+        "end": 4.756
+      },
+      {
+        "word": "di",
+        "start": 4.789,
+        "end": 4.936
+      },
+      {
+        "word": "ruang",
+        "start": 4.945,
+        "end": 5.312
+      },
+      {
+        "word": "tamu.",
+        "start": 5.336,
+        "end": 5.63
+      }
+    ],
+    "heard": "Baru tiga hari pindah ke rumah tua ini, aku sadar ada satu hal yang janggal di ruang tamu.",
+    "contiguous": true
+  },
+  "b1": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 5.691,
+    "words": [
+      {
+        "word": "Setiap",
+        "start": 5.598,
+        "end": 6.01
+      },
+      {
+        "word": "kali",
+        "start": 6.036,
+        "end": 6.311
+      },
+      {
+        "word": "menginjak",
+        "start": 6.328,
+        "end": 6.945
+      },
+      {
+        "word": "karpet",
+        "start": 6.985,
+        "end": 7.396
+      },
+      {
+        "word": "merah",
+        "start": 7.423,
+        "end": 7.766
+      },
+      {
+        "word": "di",
+        "start": 7.787,
+        "end": 7.925
+      },
+      {
+        "word": "tengah",
+        "start": 7.933,
+        "end": 8.345
+      },
+      {
+        "word": "ruangan,",
+        "start": 8.371,
+        "end": 8.851
+      },
+      {
+        "word": "lantai",
+        "start": 8.882,
+        "end": 9.293
+      },
+      {
+        "word": "kayunya",
+        "start": 9.32,
+        "end": 9.8
+      },
+      {
+        "word": "selalu",
+        "start": 9.831,
+        "end": 10.242
+      },
+      {
+        "word": "berbunyi",
+        "start": 10.268,
+        "end": 10.817
+      },
+      {
+        "word": "kopong.",
+        "start": 10.852,
+        "end": 11.264
+      }
+    ],
+    "heard": "Setiap kali menginjak karpet merah di tengah ruangan, lantai kayunya selalu berbunyi kopong.",
+    "contiguous": true
+  },
+  "b2": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 6.701,
+    "words": [
+      {
+        "word": "Saat",
+        "start": 11.29,
+        "end": 11.555
+      },
+      {
+        "word": "karpetnya",
+        "start": 11.572,
+        "end": 12.169
+      },
+      {
+        "word": "kusingkap,",
+        "start": 12.207,
+        "end": 12.804
+      },
+      {
+        "word": "ternyata",
+        "start": 12.842,
+        "end": 13.372
+      },
+      {
+        "word": "ada",
+        "start": 13.406,
+        "end": 13.605
+      },
+      {
+        "word": "pintu",
+        "start": 13.617,
+        "end": 13.949
+      },
+      {
+        "word": "jebakan",
+        "start": 13.97,
+        "end": 14.434
+      },
+      {
+        "word": "tua",
+        "start": 14.464,
+        "end": 14.663
+      },
+      {
+        "word": "dengan",
+        "start": 14.675,
+        "end": 15.073
+      },
+      {
+        "word": "gembok",
+        "start": 15.099,
+        "end": 15.496
+      },
+      {
+        "word": "berkarat",
+        "start": 15.522,
+        "end": 16.052
+      },
+      {
+        "word": "yang",
+        "start": 16.086,
+        "end": 16.351
+      },
+      {
+        "word": "entah",
+        "start": 16.368,
+        "end": 16.7
+      },
+      {
+        "word": "kenapa",
+        "start": 16.721,
+        "end": 17.119
+      },
+      {
+        "word": "sudah",
+        "start": 17.144,
+        "end": 17.476
+      },
+      {
+        "word": "terbuka.",
+        "start": 17.497,
+        "end": 17.961
+      }
+    ],
+    "heard": "Saat karpetnya kusingkap, ternyata ada pintu jebakan tua dengan gembok berkarat yang entah kenapa sudah terbuka.",
+    "contiguous": true
+  },
+  "b3": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 6.69,
+    "words": [
+      {
+        "word": "Kubuka",
+        "start": 17.99,
+        "end": 18.392
+      },
+      {
+        "word": "pintunya",
+        "start": 18.417,
+        "end": 18.953
+      },
+      {
+        "word": "pelan,",
+        "start": 18.987,
+        "end": 19.321
+      },
+      {
+        "word": "lalu",
+        "start": 19.343,
+        "end": 19.61
+      },
+      {
+        "word": "kuturuni",
+        "start": 19.627,
+        "end": 20.163
+      },
+      {
+        "word": "tangga",
+        "start": 20.197,
+        "end": 20.598
+      },
+      {
+        "word": "besi",
+        "start": 20.624,
+        "end": 20.892
+      },
+      {
+        "word": "berkarat",
+        "start": 20.909,
+        "end": 21.444
+      },
+      {
+        "word": "menuju",
+        "start": 21.478,
+        "end": 21.879
+      },
+      {
+        "word": "sebuah",
+        "start": 21.905,
+        "end": 22.306
+      },
+      {
+        "word": "bunker",
+        "start": 22.332,
+        "end": 22.734
+      },
+      {
+        "word": "beton",
+        "start": 22.759,
+        "end": 23.094
+      },
+      {
+        "word": "yang",
+        "start": 23.115,
+        "end": 23.383
+      },
+      {
+        "word": "sempit",
+        "start": 23.4,
+        "end": 23.801
+      },
+      {
+        "word": "di",
+        "start": 23.827,
+        "end": 23.961
+      },
+      {
+        "word": "bawah",
+        "start": 23.969,
+        "end": 24.304
+      },
+      {
+        "word": "tanah.",
+        "start": 24.325,
+        "end": 24.659
+      }
+    ],
+    "heard": "Kubuka pintunya pelan, lalu kuturuni tangga besi berkarat menuju sebuah bunker beton yang sempit di bawah tanah.",
+    "contiguous": true
+  },
+  "b4": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 9.041,
+    "words": [
+      {
+        "word": "Anehnya,",
+        "start": 24.681,
+        "end": 25.207
+      },
+      {
+        "word": "bohlam",
+        "start": 25.241,
+        "end": 25.692
+      },
+      {
+        "word": "kuning",
+        "start": 25.721,
+        "end": 26.172
+      },
+      {
+        "word": "di",
+        "start": 26.201,
+        "end": 26.351
+      },
+      {
+        "word": "atas",
+        "start": 26.361,
+        "end": 26.662
+      },
+      {
+        "word": "kepala",
+        "start": 26.681,
+        "end": 27.132
+      },
+      {
+        "word": "langsung",
+        "start": 27.161,
+        "end": 27.763
+      },
+      {
+        "word": "berkedip",
+        "start": 27.801,
+        "end": 28.403
+      },
+      {
+        "word": "menyala.",
+        "start": 28.441,
+        "end": 28.968
+      },
+      {
+        "word": "Padahal",
+        "start": 29.001,
+        "end": 29.528
+      },
+      {
+        "word": "meteran",
+        "start": 29.561,
+        "end": 30.088
+      },
+      {
+        "word": "listrik",
+        "start": 30.121,
+        "end": 30.648
+      },
+      {
+        "word": "rumah",
+        "start": 30.681,
+        "end": 31.058
+      },
+      {
+        "word": "ini",
+        "start": 31.082,
+        "end": 31.307
+      },
+      {
+        "word": "belum",
+        "start": 31.322,
+        "end": 31.698
+      },
+      {
+        "word": "pernah",
+        "start": 31.722,
+        "end": 32.173
+      },
+      {
+        "word": "kunyalakan",
+        "start": 32.202,
+        "end": 32.954
+      },
+      {
+        "word": "sejak",
+        "start": 33.002,
+        "end": 33.378
+      },
+      {
+        "word": "awal.",
+        "start": 33.402,
+        "end": 33.703
+      }
+    ],
+    "heard": "Anehnya, bohlam kuning di atas kepala langsung berkedip menyala. Padahal meteran listrik rumah ini belum pernah kunyalakan sejak awal.",
+    "contiguous": true
+  },
+  "b5": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 7.648,
+    "words": [
+      {
+        "word": "Di",
+        "start": 33.722,
+        "end": 33.861
+      },
+      {
+        "word": "dinding",
+        "start": 33.87,
+        "end": 34.359
+      },
+      {
+        "word": "beton",
+        "start": 34.39,
+        "end": 34.739
+      },
+      {
+        "word": "dekat",
+        "start": 34.761,
+        "end": 35.11
+      },
+      {
+        "word": "tangga,",
+        "start": 35.133,
+        "end": 35.551
+      },
+      {
+        "word": "ada",
+        "start": 35.578,
+        "end": 35.787
+      },
+      {
+        "word": "bekas",
+        "start": 35.801,
+        "end": 36.15
+      },
+      {
+        "word": "cakaran",
+        "start": 36.172,
+        "end": 36.661
+      },
+      {
+        "word": "panjang,",
+        "start": 36.692,
+        "end": 37.18
+      },
+      {
+        "word": "lengkap",
+        "start": 37.212,
+        "end": 37.7
+      },
+      {
+        "word": "dengan",
+        "start": 37.731,
+        "end": 38.15
+      },
+      {
+        "word": "denah",
+        "start": 38.177,
+        "end": 38.526
+      },
+      {
+        "word": "rumah",
+        "start": 38.548,
+        "end": 38.897
+      },
+      {
+        "word": "dan",
+        "start": 38.919,
+        "end": 39.129
+      },
+      {
+        "word": "foto",
+        "start": 39.142,
+        "end": 39.421
+      },
+      {
+        "word": "polaroid",
+        "start": 39.439,
+        "end": 39.998
+      },
+      {
+        "word": "penghuni",
+        "start": 40.033,
+        "end": 40.592
+      },
+      {
+        "word": "sebelumnya.",
+        "start": 40.627,
+        "end": 41.325
+      }
+    ],
+    "heard": "Di dinding beton dekat tangga, ada bekas cakaran panjang, lengkap dengan denah rumah dan foto polaroid penghuni sebelumnya.",
+    "contiguous": true
+  },
+  "b6": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 8.283,
+    "words": [
+      {
+        "word": "Di",
+        "start": 41.37,
+        "end": 41.527
+      },
+      {
+        "word": "pojok",
+        "start": 41.537,
+        "end": 41.93
+      },
+      {
+        "word": "ruangan,",
+        "start": 41.955,
+        "end": 42.506
+      },
+      {
+        "word": "kotak",
+        "start": 42.541,
+        "end": 42.934
+      },
+      {
+        "word": "sekering",
+        "start": 42.959,
+        "end": 43.589
+      },
+      {
+        "word": "masih",
+        "start": 43.629,
+        "end": 44.022
+      },
+      {
+        "word": "berdengung",
+        "start": 44.047,
+        "end": 44.833
+      },
+      {
+        "word": "aktif.",
+        "start": 44.884,
+        "end": 45.277
+      },
+      {
+        "word": "Menyalurkan",
+        "start": 45.302,
+        "end": 46.167
+      },
+      {
+        "word": "listrik",
+        "start": 46.222,
+        "end": 46.773
+      },
+      {
+        "word": "ke",
+        "start": 46.808,
+        "end": 46.965
+      },
+      {
+        "word": "sebuah",
+        "start": 46.975,
+        "end": 47.447
+      },
+      {
+        "word": "meja",
+        "start": 47.477,
+        "end": 47.792
+      },
+      {
+        "word": "kayu",
+        "start": 47.812,
+        "end": 48.127
+      },
+      {
+        "word": "usang",
+        "start": 48.147,
+        "end": 48.54
+      },
+      {
+        "word": "di",
+        "start": 48.565,
+        "end": 48.722
+      },
+      {
+        "word": "seberangnya.",
+        "start": 48.732,
+        "end": 49.597
+      }
+    ],
+    "heard": "Di pojok ruangan, kotak sekering masih berdengung aktif. Menyalurkan listrik ke sebuah meja kayu usang di seberangnya.",
+    "contiguous": true
+  },
+  "b7": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 6.702,
+    "words": [
+      {
+        "word": "Di",
+        "start": 49.653,
+        "end": 49.799
+      },
+      {
+        "word": "atas",
+        "start": 49.809,
+        "end": 50.102
+      },
+      {
+        "word": "meja,",
+        "start": 50.12,
+        "end": 50.413
+      },
+      {
+        "word": "radio",
+        "start": 50.432,
+        "end": 50.798
+      },
+      {
+        "word": "tua",
+        "start": 50.822,
+        "end": 51.041
+      },
+      {
+        "word": "berdesis",
+        "start": 51.055,
+        "end": 51.641
+      },
+      {
+        "word": "pelan",
+        "start": 51.679,
+        "end": 52.045
+      },
+      {
+        "word": "dengan",
+        "start": 52.069,
+        "end": 52.508
+      },
+      {
+        "word": "layar",
+        "start": 52.536,
+        "end": 52.902
+      },
+      {
+        "word": "frekuensi",
+        "start": 52.926,
+        "end": 53.585
+      },
+      {
+        "word": "hijau",
+        "start": 53.627,
+        "end": 53.993
+      },
+      {
+        "word": "yang",
+        "start": 54.017,
+        "end": 54.31
+      },
+      {
+        "word": "terus",
+        "start": 54.329,
+        "end": 54.695
+      },
+      {
+        "word": "bergerak",
+        "start": 54.718,
+        "end": 55.304
+      },
+      {
+        "word": "mencari",
+        "start": 55.342,
+        "end": 55.854
+      },
+      {
+        "word": "sinyal.",
+        "start": 55.887,
+        "end": 56.327
+      }
+    ],
+    "heard": "Di atas meja, radio tua berdesis pelan dengan layar frekuensi hijau yang terus bergerak mencari sinyal.",
+    "contiguous": true
+  },
+  "b8": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 10.214,
+    "words": [
+      {
+        "word": "Di",
+        "start": 56.355,
+        "end": 56.51
+      },
+      {
+        "word": "sebelahnya,",
+        "start": 56.52,
+        "end": 57.294
+      },
+      {
+        "word": "pemutar",
+        "start": 57.343,
+        "end": 57.885
+      },
+      {
+        "word": "kaset",
+        "start": 57.92,
+        "end": 58.307
+      },
+      {
+        "word": "masih",
+        "start": 58.332,
+        "end": 58.719
+      },
+      {
+        "word": "berputar.",
+        "start": 58.744,
+        "end": 59.363
+      },
+      {
+        "word": "Saat",
+        "start": 59.403,
+        "end": 59.712
+      },
+      {
+        "word": "kudekatkan",
+        "start": 59.732,
+        "end": 60.506
+      },
+      {
+        "word": "telinga,",
+        "start": 60.556,
+        "end": 61.098
+      },
+      {
+        "word": "isinya",
+        "start": 61.132,
+        "end": 61.597
+      },
+      {
+        "word": "rekaman",
+        "start": 61.627,
+        "end": 62.169
+      },
+      {
+        "word": "suara",
+        "start": 62.203,
+        "end": 62.59
+      },
+      {
+        "word": "langkah",
+        "start": 62.615,
+        "end": 63.157
+      },
+      {
+        "word": "kaki",
+        "start": 63.192,
+        "end": 63.502
+      },
+      {
+        "word": "yang",
+        "start": 63.521,
+        "end": 63.831
+      },
+      {
+        "word": "persis",
+        "start": 63.851,
+        "end": 64.315
+      },
+      {
+        "word": "sama",
+        "start": 64.345,
+        "end": 64.655
+      },
+      {
+        "word": "seperti",
+        "start": 64.675,
+        "end": 65.217
+      },
+      {
+        "word": "langkahku",
+        "start": 65.251,
+        "end": 65.948
+      },
+      {
+        "word": "barusan.",
+        "start": 65.993,
+        "end": 66.535
+      }
+    ],
+    "heard": "Di sebelahnya, pemutar kaset masih berputar. Saat kudekatkan telinga, isinya rekaman suara langkah kaki yang persis sama seperti langkahku barusan.",
+    "contiguous": true
+  },
+  "b9": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 9.134,
+    "words": [
+      {
+        "word": "Lebih",
+        "start": 66.569,
+        "end": 66.946
+      },
+      {
+        "word": "bikin",
+        "start": 66.97,
+        "end": 67.346
+      },
+      {
+        "word": "merinding",
+        "start": 67.37,
+        "end": 68.048
+      },
+      {
+        "word": "lagi,",
+        "start": 68.091,
+        "end": 68.393
+      },
+      {
+        "word": "pintu",
+        "start": 68.412,
+        "end": 68.789
+      },
+      {
+        "word": "brankas",
+        "start": 68.813,
+        "end": 69.34
+      },
+      {
+        "word": "besi",
+        "start": 69.373,
+        "end": 69.675
+      },
+      {
+        "word": "di",
+        "start": 69.694,
+        "end": 69.845
+      },
+      {
+        "word": "sudut",
+        "start": 69.854,
+        "end": 70.231
+      },
+      {
+        "word": "sudah",
+        "start": 70.255,
+        "end": 70.631
+      },
+      {
+        "word": "sedikit",
+        "start": 70.655,
+        "end": 71.183
+      },
+      {
+        "word": "terbuka.",
+        "start": 71.216,
+        "end": 71.744
+      },
+      {
+        "word": "Dan",
+        "start": 71.777,
+        "end": 72.003
+      },
+      {
+        "word": "di",
+        "start": 72.018,
+        "end": 72.168
+      },
+      {
+        "word": "meja",
+        "start": 72.178,
+        "end": 72.479
+      },
+      {
+        "word": "itu",
+        "start": 72.498,
+        "end": 72.724
+      },
+      {
+        "word": "ada",
+        "start": 72.739,
+        "end": 72.965
+      },
+      {
+        "word": "segelas",
+        "start": 72.979,
+        "end": 73.506
+      },
+      {
+        "word": "kopi",
+        "start": 73.54,
+        "end": 73.841
+      },
+      {
+        "word": "yang",
+        "start": 73.86,
+        "end": 74.162
+      },
+      {
+        "word": "uapnya",
+        "start": 74.181,
+        "end": 74.633
+      },
+      {
+        "word": "masih",
+        "start": 74.662,
+        "end": 75.038
+      },
+      {
+        "word": "mengepul.",
+        "start": 75.062,
+        "end": 75.665
+      }
+    ],
+    "heard": "Lebih bikin merinding lagi, pintu brankas besi di sudut sudah sedikit terbuka. Dan di meja itu ada segelas kopi yang uapnya masih mengepul.",
+    "contiguous": true
+  },
+  "b10": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 8.803,
+    "words": [
+      {
+        "word": "Di",
+        "start": 75.703,
+        "end": 75.85
+      },
+      {
+        "word": "samping",
+        "start": 75.859,
+        "end": 76.372
+      },
+      {
+        "word": "gelasnya",
+        "start": 76.404,
+        "end": 76.99
+      },
+      {
+        "word": "tergeletak",
+        "start": 77.028,
+        "end": 77.76
+      },
+      {
+        "word": "secarik",
+        "start": 77.807,
+        "end": 78.319
+      },
+      {
+        "word": "kertas",
+        "start": 78.352,
+        "end": 78.791
+      },
+      {
+        "word": "catatan",
+        "start": 78.819,
+        "end": 79.332
+      },
+      {
+        "word": "bertuliskan",
+        "start": 79.365,
+        "end": 80.17
+      },
+      {
+        "word": "tanggal",
+        "start": 80.222,
+        "end": 80.734
+      },
+      {
+        "word": "hari",
+        "start": 80.767,
+        "end": 81.06
+      },
+      {
+        "word": "ini.",
+        "start": 81.079,
+        "end": 81.298
+      },
+      {
+        "word": "Padahal",
+        "start": 81.312,
+        "end": 81.825
+      },
+      {
+        "word": "pintu",
+        "start": 81.858,
+        "end": 82.224
+      },
+      {
+        "word": "atas",
+        "start": 82.247,
+        "end": 82.54
+      },
+      {
+        "word": "tadi",
+        "start": 82.559,
+        "end": 82.852
+      },
+      {
+        "word": "terkunci",
+        "start": 82.87,
+        "end": 83.456
+      },
+      {
+        "word": "rapat",
+        "start": 83.494,
+        "end": 83.86
+      },
+      {
+        "word": "dari",
+        "start": 83.883,
+        "end": 84.176
+      },
+      {
+        "word": "luar.",
+        "start": 84.195,
+        "end": 84.488
+      }
+    ],
+    "heard": "Di samping gelasnya tergeletak secarik kertas catatan bertuliskan tanggal hari ini. Padahal pintu atas tadi terkunci rapat dari luar.",
+    "contiguous": true
+  },
+  "b11": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 11.89,
+    "words": [
+      {
+        "word": "Baru",
+        "start": 84.506,
+        "end": 84.795
+      },
+      {
+        "word": "saja",
+        "start": 84.813,
+        "end": 85.102
+      },
+      {
+        "word": "aku",
+        "start": 85.12,
+        "end": 85.336
+      },
+      {
+        "word": "berbalik",
+        "start": 85.35,
+        "end": 85.927
+      },
+      {
+        "word": "hendak",
+        "start": 85.964,
+        "end": 86.396
+      },
+      {
+        "word": "naik,",
+        "start": 86.424,
+        "end": 86.713
+      },
+      {
+        "word": "pintu",
+        "start": 86.731,
+        "end": 87.091
+      },
+      {
+        "word": "di",
+        "start": 87.114,
+        "end": 87.259
+      },
+      {
+        "word": "atasku",
+        "start": 87.268,
+        "end": 87.701
+      },
+      {
+        "word": "tiba-tiba",
+        "start": 87.728,
+        "end": 88.377
+      },
+      {
+        "word": "terbanting",
+        "start": 88.419,
+        "end": 89.14
+      },
+      {
+        "word": "menutup",
+        "start": 89.186,
+        "end": 89.69
+      },
+      {
+        "word": "sendiri.",
+        "start": 89.723,
+        "end": 90.227
+      },
+      {
+        "word": "Lampu",
+        "start": 90.26,
+        "end": 90.62
+      },
+      {
+        "word": "bunker",
+        "start": 90.643,
+        "end": 91.076
+      },
+      {
+        "word": "langsung",
+        "start": 91.103,
+        "end": 91.68
+      },
+      {
+        "word": "padam,",
+        "start": 91.717,
+        "end": 92.078
+      },
+      {
+        "word": "dan",
+        "start": 92.101,
+        "end": 92.317
+      },
+      {
+        "word": "dari",
+        "start": 92.331,
+        "end": 92.619
+      },
+      {
+        "word": "atas",
+        "start": 92.638,
+        "end": 92.926
+      },
+      {
+        "word": "terdengar",
+        "start": 92.944,
+        "end": 93.593
+      },
+      {
+        "word": "langkah",
+        "start": 93.635,
+        "end": 94.139
+      },
+      {
+        "word": "kaki...",
+        "start": 94.172,
+        "end": 94.46
+      },
+      {
+        "word": "penghuninya",
+        "start": 94.479,
+        "end": 95.272
+      },
+      {
+        "word": "baru",
+        "start": 95.322,
+        "end": 95.611
+      },
+      {
+        "word": "saja",
+        "start": 95.629,
+        "end": 95.918
+      },
+      {
+        "word": "pulang.",
+        "start": 95.936,
+        "end": 96.369
+      }
+    ],
+    "heard": "Baru saja aku berbalik hendak naik, pintu di atasku tiba-tiba terbanting menutup sendiri. Lampu bunker langsung padam, dan dari atas terdengar langkah kaki... penghuninya baru saja pulang.",
+    "contiguous": true
+  }
+}
