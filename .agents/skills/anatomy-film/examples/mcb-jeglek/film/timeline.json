@@ -1,0 +1,2175 @@
+{
+ "narration": {
+  "file": "voice/vo-full.wav",
+  "at": 0
+ },
+ "duration": 39.3,
+ "fps": 30,
+ "beats": [
+  {
+   "id": "b0",
+   "file": "voice/vo-b0.wav",
+   "at": 0,
+   "speechStart": 0.2,
+   "speechEnd": 3.5,
+   "words": [
+    {
+     "text": "Magic",
+     "start": 0.2,
+     "end": 1,
+     "group": 0
+    },
+    {
+     "text": "com,",
+     "start": 1,
+     "end": 1,
+     "group": 0
+    },
+    {
+     "text": "setrika,",
+     "start": 1,
+     "end": 1.6,
+     "group": 1
+    },
+    {
+     "text": "dispenser",
+     "start": 1.6,
+     "end": 2.3,
+     "group": 2
+    },
+    {
+     "text": "nyala",
+     "start": 2.3,
+     "end": 2.5,
+     "group": 2
+    },
+    {
+     "text": "bareng…",
+     "start": 2.5,
+     "end": 2.9,
+     "group": 2
+    },
+    {
+     "text": "jeglek!",
+     "start": 3.1,
+     "end": 3.5,
+     "group": 3
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "file": "voice/vo-b1.wav",
+   "at": 3.5,
+   "speechStart": 3.6,
+   "speechEnd": 6,
+   "words": [
+    {
+     "text": "Kok",
+     "start": 3.6,
+     "end": 3.7,
+     "group": 0
+    },
+    {
+     "text": "bisa?",
+     "start": 3.7,
+     "end": 4,
+     "group": 0
+    },
+    {
+     "text": "Kita",
+     "start": 4.1,
+     "end": 4.3,
+     "group": 1
+    },
+    {
+     "text": "bedah",
+     "start": 4.3,
+     "end": 4.6,
+     "group": 1
+    },
+    {
+     "text": "MCB",
+     "start": 4.6,
+     "end": 5.1,
+     "group": 1
+    },
+    {
+     "text": "di",
+     "start": 5.1,
+     "end": 5.2,
+     "group": 1
+    },
+    {
+     "text": "meteran",
+     "start": 5.2,
+     "end": 5.5,
+     "group": 1
+    },
+    {
+     "text": "PLN.",
+     "start": 5.5,
+     "end": 6,
+     "group": 1
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "file": "voice/vo-b2.wav",
+   "at": 6.14,
+   "speechStart": 6.2,
+   "speechEnd": 10.8,
+   "words": [
+    {
+     "text": "Rumah",
+     "start": 6.2,
+     "end": 6.6,
+     "group": 0
+    },
+    {
+     "text": "900",
+     "start": 6.6,
+     "end": 7.1,
+     "group": 0
+    },
+    {
+     "text": "VA",
+     "start": 7.1,
+     "end": 7.5,
+     "group": 0
+    },
+    {
+     "text": "dapat",
+     "start": 7.5,
+     "end": 7.8,
+     "group": 0
+    },
+    {
+     "text": "MCB",
+     "start": 7.8,
+     "end": 8.2,
+     "group": 1
+    },
+    {
+     "text": "4",
+     "start": 8.2,
+     "end": 8.4,
+     "group": 1
+    },
+    {
+     "text": "A.",
+     "start": 8.4,
+     "end": 9,
+     "group": 1
+    },
+    {
+     "text": "Semua",
+     "start": 9.1,
+     "end": 9.6,
+     "group": 2
+    },
+    {
+     "text": "arus",
+     "start": 9.6,
+     "end": 9.8,
+     "group": 2
+    },
+    {
+     "text": "rumahmu",
+     "start": 9.8,
+     "end": 10.1,
+     "group": 2
+    },
+    {
+     "text": "lewat",
+     "start": 10.3,
+     "end": 10.6,
+     "group": 2
+    },
+    {
+     "text": "sini.",
+     "start": 10.6,
+     "end": 10.8,
+     "group": 2
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "file": "voice/vo-b3.wav",
+   "at": 11,
+   "speechStart": 11,
+   "speechEnd": 16.3,
+   "words": [
+    {
+     "text": "Ini",
+     "start": 11,
+     "end": 11.2,
+     "group": 0
+    },
+    {
+     "text": "bimetal:",
+     "start": 11.2,
+     "end": 11.7,
+     "group": 0
+    },
+    {
+     "text": "dua",
+     "start": 11.8,
+     "end": 12,
+     "group": 1
+    },
+    {
+     "text": "logam",
+     "start": 12,
+     "end": 12.3,
+     "group": 1
+    },
+    {
+     "text": "yang",
+     "start": 12.3,
+     "end": 12.4,
+     "group": 1
+    },
+    {
+     "text": "direkatkan.",
+     "start": 12.4,
+     "end": 13,
+     "group": 1
+    },
+    {
+     "text": "Kalau",
+     "start": 13.2,
+     "end": 13.4,
+     "group": 2
+    },
+    {
+     "text": "panas,",
+     "start": 13.4,
+     "end": 13.8,
+     "group": 2
+    },
+    {
+     "text": "satu",
+     "start": 13.8,
+     "end": 14,
+     "group": 3
+    },
+    {
+     "text": "sisi",
+     "start": 14,
+     "end": 14.3,
+     "group": 3
+    },
+    {
+     "text": "memuai",
+     "start": 14.3,
+     "end": 14.6,
+     "group": 3
+    },
+    {
+     "text": "lebih",
+     "start": 14.6,
+     "end": 14.8,
+     "group": 3
+    },
+    {
+     "text": "banyak,",
+     "start": 14.8,
+     "end": 15.1,
+     "group": 3
+    },
+    {
+     "text": "jadi",
+     "start": 15.1,
+     "end": 15.4,
+     "group": 4
+    },
+    {
+     "text": "bilahnya",
+     "start": 15.4,
+     "end": 15.8,
+     "group": 4
+    },
+    {
+     "text": "melengkung.",
+     "start": 15.8,
+     "end": 16.3,
+     "group": 4
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "file": "voice/vo-b4.wav",
+   "at": 16.46,
+   "speechStart": 16.5,
+   "speechEnd": 22.6,
+   "words": [
+    {
+     "text": "Tiga",
+     "start": 16.5,
+     "end": 16.7,
+     "group": 0
+    },
+    {
+     "text": "alat",
+     "start": 16.7,
+     "end": 16.9,
+     "group": 0
+    },
+    {
+     "text": "tadi",
+     "start": 16.9,
+     "end": 17.3,
+     "group": 0
+    },
+    {
+     "text": "totalnya",
+     "start": 17.3,
+     "end": 17.6,
+     "group": 0
+    },
+    {
+     "text": "1250",
+     "start": 17.6,
+     "end": 18.8,
+     "group": 0
+    },
+    {
+     "text": "W.",
+     "start": 18.8,
+     "end": 19.1,
+     "group": 0
+    },
+    {
+     "text": "Dibagi",
+     "start": 19.1,
+     "end": 19.5,
+     "group": 1
+    },
+    {
+     "text": "220",
+     "start": 19.5,
+     "end": 20.2,
+     "group": 1
+    },
+    {
+     "text": "V:",
+     "start": 20.2,
+     "end": 20.5,
+     "group": 1
+    },
+    {
+     "text": "hampir",
+     "start": 20.5,
+     "end": 21,
+     "group": 2
+    },
+    {
+     "text": "6",
+     "start": 21,
+     "end": 21.2,
+     "group": 2
+    },
+    {
+     "text": "A.",
+     "start": 21.2,
+     "end": 21.7,
+     "group": 2
+    },
+    {
+     "text": "Lewat",
+     "start": 21.8,
+     "end": 22.1,
+     "group": 3
+    },
+    {
+     "text": "batas!",
+     "start": 22.1,
+     "end": 22.6,
+     "group": 3
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "file": "voice/vo-b5.wav",
+   "at": 22.65,
+   "speechStart": 22.8,
+   "speechEnd": 30,
+   "words": [
+    {
+     "text": "Bimetal",
+     "start": 22.8,
+     "end": 23.1,
+     "group": 0
+    },
+    {
+     "text": "makin",
+     "start": 23.1,
+     "end": 23.4,
+     "group": 0
+    },
+    {
+     "text": "panas,",
+     "start": 23.4,
+     "end": 23.8,
+     "group": 0
+    },
+    {
+     "text": "makin",
+     "start": 23.9,
+     "end": 24.2,
+     "group": 1
+    },
+    {
+     "text": "melengkung,",
+     "start": 24.2,
+     "end": 24.7,
+     "group": 1
+    },
+    {
+     "text": "dan",
+     "start": 24.7,
+     "end": 24.9,
+     "group": 2
+    },
+    {
+     "text": "beberapa",
+     "start": 24.9,
+     "end": 25.2,
+     "group": 2
+    },
+    {
+     "text": "menit",
+     "start": 25.2,
+     "end": 25.4,
+     "group": 2
+    },
+    {
+     "text": "kemudian",
+     "start": 25.4,
+     "end": 25.9,
+     "group": 2
+    },
+    {
+     "text": "mendorong",
+     "start": 25.9,
+     "end": 26.5,
+     "group": 3
+    },
+    {
+     "text": "tuas",
+     "start": 26.5,
+     "end": 26.7,
+     "group": 3
+    },
+    {
+     "text": "pemicu…",
+     "start": 26.7,
+     "end": 27.1,
+     "group": 3
+    },
+    {
+     "text": "jeglek!",
+     "start": 27.3,
+     "end": 27.6,
+     "group": 4
+    },
+    {
+     "text": "Pegas",
+     "start": 27.7,
+     "end": 28,
+     "group": 5
+    },
+    {
+     "text": "membuka",
+     "start": 28,
+     "end": 28.3,
+     "group": 5
+    },
+    {
+     "text": "kontak,",
+     "start": 28.3,
+     "end": 28.7,
+     "group": 5
+    },
+    {
+     "text": "apinya",
+     "start": 28.7,
+     "end": 29.1,
+     "group": 6
+    },
+    {
+     "text": "dipadamkan",
+     "start": 29.1,
+     "end": 29.6,
+     "group": 6
+    },
+    {
+     "text": "di",
+     "start": 29.6,
+     "end": 29.7,
+     "group": 6
+    },
+    {
+     "text": "sini.",
+     "start": 29.7,
+     "end": 30,
+     "group": 6
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "file": "voice/vo-b6.wav",
+   "at": 30.04,
+   "speechStart": 30.1,
+   "speechEnd": 34.9,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 30.1,
+     "end": 30.3,
+     "group": 0
+    },
+    {
+     "text": "korsleting,",
+     "start": 30.3,
+     "end": 31,
+     "group": 0
+    },
+    {
+     "text": "nggak",
+     "start": 31.5,
+     "end": 31.6,
+     "group": 1
+    },
+    {
+     "text": "pakai",
+     "start": 31.6,
+     "end": 31.8,
+     "group": 1
+    },
+    {
+     "text": "nunggu:",
+     "start": 31.8,
+     "end": 32.2,
+     "group": 1
+    },
+    {
+     "text": "kumparan",
+     "start": 32.2,
+     "end": 32.6,
+     "group": 2
+    },
+    {
+     "text": "ini",
+     "start": 32.6,
+     "end": 32.8,
+     "group": 2
+    },
+    {
+     "text": "langsung",
+     "start": 32.8,
+     "end": 33.2,
+     "group": 2
+    },
+    {
+     "text": "menyentak",
+     "start": 33.2,
+     "end": 33.5,
+     "group": 2
+    },
+    {
+     "text": "kontak",
+     "start": 33.5,
+     "end": 33.9,
+     "group": 3
+    },
+    {
+     "text": "dalam",
+     "start": 33.9,
+     "end": 34.1,
+     "group": 3
+    },
+    {
+     "text": "hitungan",
+     "start": 34.1,
+     "end": 34.4,
+     "group": 3
+    },
+    {
+     "text": "milidetik.",
+     "start": 34.4,
+     "end": 34.9,
+     "group": 3
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "file": "voice/vo-b7.wav",
+   "at": 34.92,
+   "speechStart": 34.92,
+   "speechEnd": 39,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 34.92,
+     "end": 35.3,
+     "group": 0
+    },
+    {
+     "text": "MCB",
+     "start": 35.3,
+     "end": 35.7,
+     "group": 0
+    },
+    {
+     "text": "jeglek",
+     "start": 35.7,
+     "end": 36,
+     "group": 0
+    },
+    {
+     "text": "itu",
+     "start": 36,
+     "end": 36.2,
+     "group": 0
+    },
+    {
+     "text": "bukan",
+     "start": 36.2,
+     "end": 36.4,
+     "group": 0
+    },
+    {
+     "text": "rusak.",
+     "start": 36.4,
+     "end": 36.9,
+     "group": 0
+    },
+    {
+     "text": "Justru",
+     "start": 36.9,
+     "end": 37.3,
+     "group": 1
+    },
+    {
+     "text": "dia",
+     "start": 37.3,
+     "end": 37.5,
+     "group": 1
+    },
+    {
+     "text": "lagi",
+     "start": 37.5,
+     "end": 37.7,
+     "group": 1
+    },
+    {
+     "text": "kerja,",
+     "start": 37.7,
+     "end": 38.2,
+     "group": 1
+    },
+    {
+     "text": "tiap",
+     "start": 38.4,
+     "end": 38.5,
+     "group": 2
+    },
+    {
+     "text": "kali…",
+     "start": 38.5,
+     "end": 39,
+     "group": 2
+    }
+   ]
+  }
+ ],
+ "sim": [
+  {
+   "t": 0,
+   "s": 0
+  },
+  {
+   "t": 0.25,
+   "s": 30.05,
+   "ease": "linear"
+  },
+  {
+   "t": 1.05,
+   "s": 75.05,
+   "ease": "linear"
+  },
+  {
+   "t": 1.6500000000000001,
+   "s": 120.05,
+   "ease": "linear"
+  },
+  {
+   "t": 3.0700000000000003,
+   "s": 261.24,
+   "ease": "linear"
+  },
+  {
+   "t": 4.098999999999999,
+   "s": 267.25,
+   "ease": "linear"
+  },
+  {
+   "t": 4.1,
+   "s": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 16.3,
+   "s": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 16.55,
+   "s": 30.05,
+   "ease": "linear"
+  },
+  {
+   "t": 16.75,
+   "s": 75.05,
+   "ease": "linear"
+  },
+  {
+   "t": 16.95,
+   "s": 120.05,
+   "ease": "linear"
+  },
+  {
+   "t": 22.8,
+   "s": 122,
+   "ease": "linear"
+  },
+  {
+   "t": 23.317,
+   "s": 134.15,
+   "ease": "linear"
+  },
+  {
+   "t": 23.833,
+   "s": 147.45,
+   "ease": "linear"
+  },
+  {
+   "t": 24.35,
+   "s": 162.15,
+   "ease": "linear"
+  },
+  {
+   "t": 24.867,
+   "s": 178.55,
+   "ease": "linear"
+  },
+  {
+   "t": 25.383,
+   "s": 197.1,
+   "ease": "linear"
+  },
+  {
+   "t": 25.9,
+   "s": 218.55,
+   "ease": "linear"
+  },
+  {
+   "t": 26.128,
+   "s": 224.85,
+   "ease": "linear"
+  },
+  {
+   "t": 26.357,
+   "s": 231.4,
+   "ease": "linear"
+  },
+  {
+   "t": 26.585,
+   "s": 238.3,
+   "ease": "linear"
+  },
+  {
+   "t": 26.813,
+   "s": 245.55,
+   "ease": "linear"
+  },
+  {
+   "t": 27.042,
+   "s": 253.2,
+   "ease": "linear"
+  },
+  {
+   "t": 27.27,
+   "s": 261.24,
+   "ease": "linear"
+  },
+  {
+   "t": 30.079,
+   "s": 279.25,
+   "ease": "linear"
+  },
+  {
+   "t": 30.080000000000002,
+   "s": 0,
+   "ease": "hold"
+  }
+ ],
+ "engage": [
+  {
+   "t": 0,
+   "kind": "hold",
+   "v": 1
+  },
+  {
+   "t": 3.1,
+   "kind": "trip",
+   "dur": 0.06
+  },
+  {
+   "t": 4.1,
+   "kind": "reset",
+   "dur": 0.12
+  },
+  {
+   "t": 27.3,
+   "kind": "trip",
+   "dur": 0.06
+  },
+  {
+   "t": 30.080000000000002,
+   "kind": "reset",
+   "dur": 0.12
+  },
+  {
+   "t": 33.29,
+   "kind": "trip",
+   "dur": 0.04
+  }
+ ],
+ "released": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 3.0700000000000003,
+   "v": 1,
+   "ease": "hold"
+  },
+  {
+   "t": 4.1,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 27.27,
+   "v": 1,
+   "ease": "hold"
+  },
+  {
+   "t": 30.080000000000002,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 33.28,
+   "v": 1,
+   "ease": "hold"
+  }
+ ],
+ "arc": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 3.1,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 4.05,
+   "v": 1,
+   "ease": "linear"
+  },
+  {
+   "t": 4.06,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 27.3,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 29.75,
+   "v": 1,
+   "ease": "linear"
+  },
+  {
+   "t": 29.76,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 33.29,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 34.19,
+   "v": 1,
+   "ease": "linear"
+  },
+  {
+   "t": 34.199999999999996,
+   "v": 0,
+   "ease": "hold"
+  }
+ ],
+ "strike": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 33.22,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 33.339999999999996,
+   "v": 1,
+   "ease": "linear"
+  },
+  {
+   "t": 33.74,
+   "v": 1,
+   "ease": "hold"
+  },
+  {
+   "t": 34.19,
+   "v": 0
+  }
+ ],
+ "short": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 31.03,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 31.060000000000002,
+   "v": 1,
+   "ease": "linear"
+  },
+  {
+   "t": 33.29,
+   "v": 1,
+   "ease": "hold"
+  },
+  {
+   "t": 33.3,
+   "v": 0,
+   "ease": "hold"
+  }
+ ],
+ "cool": [
+  {
+   "t": 0,
+   "v": 0
+  }
+ ],
+ "demo": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 13.35,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 16.25,
+   "v": 0.72
+  },
+  {
+   "t": 16.45,
+   "v": 0.72,
+   "ease": "hold"
+  },
+  {
+   "t": 16.9,
+   "v": 0
+  }
+ ],
+ "split": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 11.75,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 12.15,
+   "v": 1
+  },
+  {
+   "t": 12.4,
+   "v": 1,
+   "ease": "hold"
+  },
+  {
+   "t": 12.52,
+   "v": 0,
+   "ease": "linear"
+  }
+ ],
+ "msClock": {
+  "keys": [
+   {
+    "t": 31.03,
+    "v": 0
+   },
+   {
+    "t": 33.24,
+    "v": 0.3,
+    "ease": "linear"
+   },
+   {
+    "t": 33.29,
+    "v": 0.5,
+    "ease": "linear"
+   },
+   {
+    "t": 34.19,
+    "v": 2.5,
+    "ease": "linear"
+   }
+  ],
+  "until": 34.92
+ },
+ "lapse": {
+  "from": 22.75,
+  "until": 28.1,
+  "s0": 120
+ },
+ "view": [
+  {
+   "t": 0,
+   "box": [
+    211.6345,
+    263.71575,
+    325.311,
+    253.01850000000002
+   ]
+  },
+  {
+   "t": 3.1,
+   "box": [
+    224.0273,
+    273.35455,
+    300.5254,
+    233.74089999999998
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 4.05,
+   "box": [
+    227.1255,
+    275.76425,
+    294.329,
+    228.92149999999998
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 4.699999999999999,
+   "box": [
+    19.99,
+    115.89,
+    637.81,
+    496.07
+   ]
+  },
+  {
+   "t": 6.8,
+   "box": [
+    299.87,
+    287.77,
+    271.53,
+    211.19
+   ]
+  },
+  {
+   "t": 9.049999999999999,
+   "box": [
+    306.65825,
+    293.04974999999996,
+    257.95349999999996,
+    200.63049999999998
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 9.65,
+   "box": [
+    19.99,
+    115.89,
+    637.81,
+    496.07
+   ]
+  },
+  {
+   "t": 11.45,
+   "box": [
+    238.6,
+    367.1,
+    175.23,
+    136.29
+   ]
+  },
+  {
+   "t": 16.3,
+   "box": [
+    250.8661,
+    376.6403,
+    150.6978,
+    117.20939999999999
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 17,
+   "box": [
+    19.99,
+    115.89,
+    637.81,
+    496.07
+   ]
+  },
+  {
+   "t": 22.6,
+   "box": [
+    42.313349999999986,
+    133.25244999999998,
+    593.1632999999999,
+    461.3451
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 23.5,
+   "box": [
+    242.79,
+    327.12,
+    214.09,
+    166.52
+   ]
+  },
+  {
+   "t": 27.3,
+   "box": [
+    259.9172,
+    340.4416,
+    179.8356,
+    139.8768
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 27.6,
+   "box": [
+    259.9172,
+    340.4416,
+    179.8356,
+    139.8768
+   ],
+   "ease": "hold"
+  },
+  {
+   "t": 28.25,
+   "box": [
+    176.13,
+    254.12,
+    197.62,
+    153.7
+   ]
+  },
+  {
+   "t": 29,
+   "box": [
+    131.89,
+    261.39,
+    170.67,
+    132.75
+   ]
+  },
+  {
+   "t": 30.080000000000002,
+   "box": [
+    136.15675,
+    264.70875,
+    162.13649999999998,
+    126.1125
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 30.53,
+   "box": [
+    135.9,
+    193.99,
+    274.95,
+    213.85
+   ]
+  },
+  {
+   "t": 33.24,
+   "box": [
+    149.6475,
+    204.6825,
+    247.45499999999998,
+    192.465
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 34.870000000000005,
+   "box": [
+    155.1465,
+    208.95950000000002,
+    236.457,
+    183.911
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 35.52,
+   "box": [
+    19.99,
+    115.89,
+    637.81,
+    496.07
+   ]
+  },
+  {
+   "t": 36.9,
+   "box": [
+    32.74620000000001,
+    125.8114,
+    612.2975999999999,
+    476.2272
+   ],
+   "ease": "linear"
+  },
+  {
+   "t": 39.3,
+   "box": [
+    211.6345,
+    263.71575,
+    325.311,
+    253.01850000000002
+   ]
+  }
+ ],
+ "dark": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 3.15,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 3.2,
+   "v": 0.9,
+   "ease": "linear"
+  },
+  {
+   "t": 3.28,
+   "v": 0.62,
+   "ease": "linear"
+  },
+  {
+   "t": 3.36,
+   "v": 0.95,
+   "ease": "linear"
+  },
+  {
+   "t": 3.44,
+   "v": 0.64,
+   "ease": "linear"
+  },
+  {
+   "t": 3.52,
+   "v": 0.88,
+   "ease": "linear"
+  },
+  {
+   "t": 3.6,
+   "v": 0.66,
+   "ease": "linear"
+  },
+  {
+   "t": 3.68,
+   "v": 0.8,
+   "ease": "linear"
+  },
+  {
+   "t": 3.76,
+   "v": 0.62,
+   "ease": "linear"
+  },
+  {
+   "t": 4.1,
+   "v": 0.62,
+   "ease": "hold"
+  },
+  {
+   "t": 4.18,
+   "v": 0,
+   "ease": "linear"
+  }
+ ],
+ "focus": [
+  {
+   "t": 0,
+   "part": "bimetal"
+  },
+  {
+   "t": 1.6500000000000001,
+   "part": "bimetal trip"
+  },
+  {
+   "t": 3.1,
+   "part": "toggle"
+  },
+  {
+   "t": 4.1,
+   "part": ""
+  },
+  {
+   "t": 11,
+   "part": "bimetal"
+  },
+  {
+   "t": 16.5,
+   "part": ""
+  },
+  {
+   "t": 22.8,
+   "part": "bimetal"
+  },
+  {
+   "t": 25.9,
+   "part": "bimetal trip"
+  },
+  {
+   "t": 27.3,
+   "part": "trip latch toggle"
+  },
+  {
+   "t": 27.7,
+   "part": "spring arm"
+  },
+  {
+   "t": 28.7,
+   "part": ""
+  },
+  {
+   "t": 30.080000000000002,
+   "part": ""
+  },
+  {
+   "t": 32.2,
+   "part": "coil striker"
+  },
+  {
+   "t": 33.589999999999996,
+   "part": "arm"
+  },
+  {
+   "t": 34.92,
+   "part": ""
+  }
+ ],
+ "titles": [
+  {
+   "t": 0,
+   "text": "Kenapa listrik *jeglek* kalau banyak alat nyala?"
+  },
+  {
+   "t": 6.1899999999999995,
+   "text": "Semua arus lewat *MCB 4 A*"
+  },
+  {
+   "t": 11.05,
+   "text": "*Bimetal*: dipanasi, melengkung"
+  },
+  {
+   "t": 16.51,
+   "text": "1250 W ÷ 220 V ≈ *5,7 A*"
+  },
+  {
+   "t": 22.7,
+   "text": "Beberapa menit kemudian: *jeglek!*"
+  },
+  {
+   "t": 30.09,
+   "text": "Korsleting? *Kumparan* menyentak"
+  },
+  {
+   "t": 34.97,
+   "text": "Jeglek bukan rusak. *Dia lagi kerja.*"
+  }
+ ],
+ "modes": [
+  {
+   "t": 0,
+   "text": "AMAN",
+   "kind": "ok"
+  },
+  {
+   "t": 1.05,
+   "text": "MEPET",
+   "kind": "warn"
+  },
+  {
+   "t": 1.6500000000000001,
+   "text": "BEBAN LEBIH",
+   "kind": "hot"
+  },
+  {
+   "t": 3.1,
+   "text": "PADAM",
+   "kind": "off"
+  },
+  {
+   "t": 4.1,
+   "text": "AMAN",
+   "kind": "ok"
+  },
+  {
+   "t": 16.75,
+   "text": "MEPET",
+   "kind": "warn"
+  },
+  {
+   "t": 16.95,
+   "text": "BEBAN LEBIH",
+   "kind": "hot"
+  },
+  {
+   "t": 27.3,
+   "text": "PADAM",
+   "kind": "off"
+  },
+  {
+   "t": 30.080000000000002,
+   "text": "AMAN",
+   "kind": "ok"
+  },
+  {
+   "t": 31.03,
+   "text": "KORSLETING",
+   "kind": "hot"
+  },
+  {
+   "t": 33.29,
+   "text": "PADAM",
+   "kind": "off"
+  }
+ ],
+ "stamps": [
+  {
+   "t": 0.14,
+   "size": 0.5,
+   "text": "+ MAGIC COM",
+   "kind": "info"
+  },
+  {
+   "t": 0.96,
+   "size": 0.5,
+   "text": "+ SETRIKA",
+   "kind": "info"
+  },
+  {
+   "t": 1.56,
+   "size": 0.5,
+   "text": "+ DISPENSER",
+   "kind": "info"
+  },
+  {
+   "t": 3.1,
+   "size": 1,
+   "text": "JEGLEK!"
+  },
+  {
+   "t": 16.44,
+   "size": 0.5,
+   "text": "+ MAGIC COM",
+   "kind": "info"
+  },
+  {
+   "t": 16.66,
+   "size": 0.5,
+   "text": "+ SETRIKA",
+   "kind": "info"
+  },
+  {
+   "t": 16.86,
+   "size": 0.5,
+   "text": "+ DISPENSER",
+   "kind": "info"
+  },
+  {
+   "t": 21.8,
+   "size": 0.62,
+   "text": "LEWAT BATAS!",
+   "kind": "danger"
+  },
+  {
+   "t": 24.9,
+   "size": 0.6,
+   "text": "+2 MENIT",
+   "kind": "info"
+  },
+  {
+   "t": 27.3,
+   "size": 1.15,
+   "text": "JEGLEK!"
+  },
+  {
+   "t": 31.03,
+   "size": 0.7,
+   "text": "KORSLETING!",
+   "kind": "danger"
+  }
+ ],
+ "tags": [
+  {
+   "t": 0,
+   "names": ""
+  },
+  {
+   "t": 8.149999999999999,
+   "names": "label"
+  },
+  {
+   "t": 9.1,
+   "names": ""
+  },
+  {
+   "t": 11.2,
+   "names": "bimetal"
+  },
+  {
+   "t": 13.8,
+   "names": "hot cold"
+  },
+  {
+   "t": 16.1,
+   "names": "bimetal"
+  },
+  {
+   "t": 16.5,
+   "names": ""
+  },
+  {
+   "t": 22.8,
+   "names": "bimetal"
+  },
+  {
+   "t": 26.5,
+   "names": "trip"
+  },
+  {
+   "t": 27.25,
+   "names": ""
+  },
+  {
+   "t": 27.9,
+   "names": "spring"
+  },
+  {
+   "t": 28.7,
+   "names": "chute"
+  },
+  {
+   "t": 30.080000000000002,
+   "names": ""
+  },
+  {
+   "t": 32.2,
+   "names": "coil"
+  },
+  {
+   "t": 34.089999999999996,
+   "names": ""
+  }
+ ],
+ "tagList": [
+  {
+   "name": "bimetal",
+   "label": "BIMETAL →"
+  },
+  {
+   "name": "hot",
+   "label": "MEMUAI BANYAK →"
+  },
+  {
+   "name": "cold",
+   "label": "← MEMUAI SEDIKIT"
+  },
+  {
+   "name": "coil",
+   "label": "KUMPARAN →"
+  },
+  {
+   "name": "trip",
+   "label": "← TUAS PEMICU"
+  },
+  {
+   "name": "spring",
+   "label": "← PEGAS"
+  },
+  {
+   "name": "chute",
+   "label": "PEMADAM API →"
+  },
+  {
+   "name": "label",
+   "label": "← PUNYAMU BERAPA A?"
+  }
+ ],
+ "guides": [
+  {
+   "t": 0,
+   "name": ""
+  },
+  {
+   "t": 8.1,
+   "name": "4A"
+  },
+  {
+   "t": 9.1,
+   "name": ""
+  },
+  {
+   "t": 21.7,
+   "name": "4A"
+  },
+  {
+   "t": 27.900000000000002,
+   "name": ""
+  }
+ ],
+ "punch": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 3.08,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 3.1350000000000002,
+   "v": 0.08,
+   "ease": "linear"
+  },
+  {
+   "t": 3.7,
+   "v": 0
+  },
+  {
+   "t": 27.28,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 27.335,
+   "v": 0.14,
+   "ease": "linear"
+  },
+  {
+   "t": 28,
+   "v": 0.05
+  },
+  {
+   "t": 28.6,
+   "v": 0
+  },
+  {
+   "t": 31.01,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 31.065,
+   "v": 0.05,
+   "ease": "linear"
+  },
+  {
+   "t": 31.630000000000003,
+   "v": 0
+  },
+  {
+   "t": 33.269999999999996,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 33.324999999999996,
+   "v": 0.08,
+   "ease": "linear"
+  },
+  {
+   "t": 34.089999999999996,
+   "v": 0
+  }
+ ],
+ "shake": [
+  {
+   "t": 3.1,
+   "a": 0.03,
+   "decay": 0.18
+  },
+  {
+   "t": 27.3,
+   "a": 0.04,
+   "decay": 0.24
+  },
+  {
+   "t": 31.03,
+   "a": 0.022,
+   "decay": 0.2
+  },
+  {
+   "t": 33.29,
+   "a": 0.03,
+   "decay": 0.18
+  }
+ ],
+ "flash": [
+  {
+   "t": 0,
+   "v": 0
+  },
+  {
+   "t": 3.0900000000000003,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 3.13,
+   "v": 1.1,
+   "ease": "linear"
+  },
+  {
+   "t": 3.4,
+   "v": 0
+  },
+  {
+   "t": 4.09,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 4.13,
+   "v": 1.3,
+   "ease": "linear"
+  },
+  {
+   "t": 4.42,
+   "v": 0
+  },
+  {
+   "t": 27.29,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 27.330000000000002,
+   "v": 1.4,
+   "ease": "linear"
+  },
+  {
+   "t": 27.7,
+   "v": 0
+  },
+  {
+   "t": 30.07,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 30.110000000000003,
+   "v": 1.1,
+   "ease": "linear"
+  },
+  {
+   "t": 30.3,
+   "v": 0
+  },
+  {
+   "t": 31.02,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 31.060000000000002,
+   "v": 0.9,
+   "ease": "linear"
+  },
+  {
+   "t": 31.330000000000002,
+   "v": 0
+  },
+  {
+   "t": 33.28,
+   "v": 0,
+   "ease": "hold"
+  },
+  {
+   "t": 33.32,
+   "v": 1,
+   "ease": "linear"
+  },
+  {
+   "t": 33.589999999999996,
+   "v": 0
+  }
+ ],
+ "endCard": [
+  {
+   "t": 0,
+   "v": 0
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "room",
+   "until": 39.3,
+   "gain": 0.5
+  },
+  {
+   "t": 0,
+   "kind": "hum",
+   "until": 0.25,
+   "gain": 0.03
+  },
+  {
+   "t": 0.17,
+   "kind": "relay",
+   "gain": 0.26
+  },
+  {
+   "t": 0.97,
+   "kind": "relay",
+   "gain": 0.26
+  },
+  {
+   "t": 1.57,
+   "kind": "relay",
+   "gain": 0.26
+  },
+  {
+   "t": 0.25,
+   "kind": "buzz",
+   "until": 1.05,
+   "gain": 0.05
+  },
+  {
+   "t": 1.05,
+   "kind": "buzz",
+   "until": 1.6500000000000001,
+   "gain": 0.08
+  },
+  {
+   "t": 1.6500000000000001,
+   "kind": "buzz",
+   "until": 3.1,
+   "gain": 0.13
+  },
+  {
+   "t": 3.0900000000000003,
+   "kind": "jeglek",
+   "gain": 1.25
+  },
+  {
+   "t": 3.11,
+   "kind": "snap",
+   "gain": 0.55
+  },
+  {
+   "t": 3.12,
+   "kind": "arc",
+   "dur": 0.45,
+   "gain": 0.45
+  },
+  {
+   "t": 3.16,
+   "kind": "powerdown",
+   "dur": 1,
+   "gain": 0.5
+  },
+  {
+   "t": 3.8,
+   "kind": "whoosh",
+   "dur": 0.6,
+   "gain": 0.4
+  },
+  {
+   "t": 4.08,
+   "kind": "press",
+   "gain": 1
+  },
+  {
+   "t": 4.1499999999999995,
+   "kind": "powerup",
+   "dur": 0.7,
+   "gain": 0.3
+  },
+  {
+   "t": 4.3,
+   "kind": "hum",
+   "until": 16.55,
+   "gain": 0.03
+  },
+  {
+   "t": 16.47,
+   "kind": "relay",
+   "gain": 0.26
+  },
+  {
+   "t": 16.669999999999998,
+   "kind": "relay",
+   "gain": 0.26
+  },
+  {
+   "t": 16.869999999999997,
+   "kind": "relay",
+   "gain": 0.26
+  },
+  {
+   "t": 16.55,
+   "kind": "buzz",
+   "until": 16.75,
+   "gain": 0.05
+  },
+  {
+   "t": 16.75,
+   "kind": "buzz",
+   "until": 16.95,
+   "gain": 0.08
+  },
+  {
+   "t": 16.95,
+   "kind": "buzz",
+   "until": 27.3,
+   "gain": 0.12
+  },
+  {
+   "t": 23.1,
+   "kind": "riser",
+   "until": 27.2,
+   "gain": 0.17
+  },
+  {
+   "t": 27.29,
+   "kind": "jeglek",
+   "gain": 1.45
+  },
+  {
+   "t": 27.310000000000002,
+   "kind": "snap",
+   "gain": 0.75
+  },
+  {
+   "t": 27.32,
+   "kind": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 27.330000000000002,
+   "kind": "arc",
+   "dur": 1.4,
+   "gain": 0.5
+  },
+  {
+   "t": 29.830000000000002,
+   "kind": "whoosh",
+   "dur": 0.5,
+   "gain": 0.3
+  },
+  {
+   "t": 30.060000000000002,
+   "kind": "press",
+   "gain": 0.9
+  },
+  {
+   "t": 31.02,
+   "kind": "arc",
+   "dur": 0.25,
+   "gain": 1.2
+  },
+  {
+   "t": 31.03,
+   "kind": "zap",
+   "dur": 0.7,
+   "gain": 1.7
+  },
+  {
+   "t": 31.03,
+   "kind": "drop",
+   "dur": 0.8,
+   "gain": 1.4
+  },
+  {
+   "t": 31.040000000000003,
+   "kind": "impact",
+   "gain": 0.8
+  },
+  {
+   "t": 31.080000000000002,
+   "kind": "buzz",
+   "until": 33.29,
+   "gain": 0.2
+  },
+  {
+   "t": 33.28,
+   "kind": "jeglek",
+   "gain": 1.15
+  },
+  {
+   "t": 38.8,
+   "kind": "whoosh",
+   "dur": 0.55,
+   "gain": 0.26
+  },
+  {
+   "t": 33.31,
+   "kind": "arc",
+   "dur": 0.7,
+   "gain": 0.45
+  }
+ ],
+ "bed": {
+  "pad": 0.4,
+  "groove": 0.42,
+  "arp": 0.2,
+  "duck": 0.42,
+  "fadeIn": 0.05,
+  "from": 0.05,
+  "dropFrom": 23.1,
+  "dropTo": 27.75
+ },
+ "spark": {
+  "w": 170,
+  "h": 52,
+  "lo": 0,
+  "hi": 7,
+  "end": 281,
+  "guides": [
+   {
+    "value": 4,
+    "name": "4A",
+    "label": "4 A"
+   }
+  ]
+ },
+ "marks": {
+  "magic": 0.2,
+  "setrika": 1,
+  "dispenser": 1.6,
+  "jeglek1": 3.1,
+  "resetAt": 4.1,
+  "rumah": 6.2,
+  "ini": 11,
+  "tiga": 16.5,
+  "makin": 23.1,
+  "mendorong": 25.9,
+  "jeglek2": 27.3,
+  "pegas": 27.7,
+  "apinya": 28.7,
+  "reset2": 30.080000000000002,
+  "shortAt": 31.03,
+  "strikeAt": 33.24,
+  "magTrip": 33.29,
+  "jadi": 34.92
+ },
+ "boxes": {
+  "whole": [
+   19.99,
+   115.89,
+   637.81,
+   496.07
+  ],
+  "hook": [
+   219.38,
+   269.74,
+   309.82,
+   240.97
+  ],
+  "trip": [
+   242.79,
+   327.12,
+   214.09,
+   166.52
+  ],
+  "bimetal": [
+   238.6,
+   367.1,
+   175.23,
+   136.29
+  ],
+  "front": [
+   299.87,
+   287.77,
+   271.53,
+   211.19
+  ],
+  "arcView": [
+   176.13,
+   254.12,
+   197.62,
+   153.7
+  ],
+  "chuteView": [
+   131.89,
+   261.39,
+   170.67,
+   132.75
+  ],
+  "shortBox": [
+   135.9,
+   193.99,
+   274.95,
+   213.85
+  ]
+ }
+}
