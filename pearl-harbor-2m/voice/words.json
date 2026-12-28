@@ -1,0 +1,1342 @@
+{
+  "b0": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 10.315,
+    "words": [
+      {
+        "word": "Minggu",
+        "start": 0.115,
+        "end": 0.389
+      },
+      {
+        "word": "pagi",
+        "start": 0.389,
+        "end": 0.961
+      },
+      {
+        "word": "tujuh",
+        "start": 1.274,
+        "end": 1.56
+      },
+      {
+        "word": "Desember",
+        "start": 1.56,
+        "end": 1.977
+      },
+      {
+        "word": "seribu",
+        "start": 1.977,
+        "end": 2.316
+      },
+      {
+        "word": "sembilan",
+        "start": 2.316,
+        "end": 2.641
+      },
+      {
+        "word": "ratus",
+        "start": 2.641,
+        "end": 2.967
+      },
+      {
+        "word": "empat",
+        "start": 2.967,
+        "end": 3.227
+      },
+      {
+        "word": "puluh",
+        "start": 3.227,
+        "end": 3.396
+      },
+      {
+        "word": "satu",
+        "start": 3.396,
+        "end": 3.943
+      },
+      {
+        "word": "Pangkalan",
+        "start": 4.831,
+        "end": 5.234
+      },
+      {
+        "word": "laut",
+        "start": 5.234,
+        "end": 5.469
+      },
+      {
+        "word": "Pearl",
+        "start": 5.469,
+        "end": 5.677
+      },
+      {
+        "word": "Harbor",
+        "start": 5.677,
+        "end": 6.055
+      },
+      {
+        "word": "di",
+        "start": 6.055,
+        "end": 6.172
+      },
+      {
+        "word": "Hawaii",
+        "start": 6.172,
+        "end": 6.393
+      },
+      {
+        "word": "tampak",
+        "start": 6.393,
+        "end": 6.693
+      },
+      {
+        "word": "tenang",
+        "start": 6.693,
+        "end": 7.161
+      },
+      {
+        "word": "puluhan",
+        "start": 7.487,
+        "end": 7.878
+      },
+      {
+        "word": "kapal",
+        "start": 7.878,
+        "end": 8.151
+      },
+      {
+        "word": "perang",
+        "start": 8.151,
+        "end": 8.359
+      },
+      {
+        "word": "Amerika",
+        "start": 8.359,
+        "end": 8.75
+      },
+      {
+        "word": "bersandar",
+        "start": 8.75,
+        "end": 9.193
+      },
+      {
+        "word": "rapi",
+        "start": 9.193,
+        "end": 9.479
+      },
+      {
+        "word": "tanpa",
+        "start": 9.479,
+        "end": 9.792
+      },
+      {
+        "word": "curiga",
+        "start": 9.792,
+        "end": 10.43
+      }
+    ],
+    "heard": "Minggu pagi, 7 Desember 1941. Pangkalan laut Pearl Harbor di Hawaii tampak tenang, puluhan kapal perang Amerika bersandar rapi tanpa curiga.",
+    "contiguous": true
+  },
+  "b1": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 9.857,
+    "words": [
+      {
+        "word": "Namun",
+        "start": 11.315,
+        "end": 11.641
+      },
+      {
+        "word": "di",
+        "start": 11.641,
+        "end": 11.732
+      },
+      {
+        "word": "pos",
+        "start": 11.732,
+        "end": 11.953
+      },
+      {
+        "word": "radar",
+        "start": 11.953,
+        "end": 12.201
+      },
+      {
+        "word": "puncak",
+        "start": 12.201,
+        "end": 12.526
+      },
+      {
+        "word": "bukit",
+        "start": 12.526,
+        "end": 13.034
+      },
+      {
+        "word": "dua",
+        "start": 13.333,
+        "end": 13.542
+      },
+      {
+        "word": "prajurit",
+        "start": 13.542,
+        "end": 13.958
+      },
+      {
+        "word": "melihat",
+        "start": 13.958,
+        "end": 14.258
+      },
+      {
+        "word": "gelombang",
+        "start": 14.258,
+        "end": 14.622
+      },
+      {
+        "word": "sinyal",
+        "start": 14.622,
+        "end": 14.974
+      },
+      {
+        "word": "raksasa",
+        "start": 14.974,
+        "end": 15.417
+      },
+      {
+        "word": "mendekat",
+        "start": 15.417,
+        "end": 15.937
+      },
+      {
+        "word": "Mereka",
+        "start": 16.823,
+        "end": 17.096
+      },
+      {
+        "word": "melapor",
+        "start": 17.096,
+        "end": 17.396
+      },
+      {
+        "word": "ke",
+        "start": 17.396,
+        "end": 17.461
+      },
+      {
+        "word": "markas",
+        "start": 17.461,
+        "end": 18.086
+      },
+      {
+        "word": "tapi",
+        "start": 18.346,
+        "end": 18.594
+      },
+      {
+        "word": "komandan",
+        "start": 18.594,
+        "end": 19.036
+      },
+      {
+        "word": "mengira",
+        "start": 19.036,
+        "end": 19.284
+      },
+      {
+        "word": "itu",
+        "start": 19.284,
+        "end": 19.544
+      },
+      {
+        "word": "cuma",
+        "start": 19.544,
+        "end": 19.792
+      },
+      {
+        "word": "pesawat",
+        "start": 19.792,
+        "end": 20.195
+      },
+      {
+        "word": "Amerika",
+        "start": 20.195,
+        "end": 20.573
+      },
+      {
+        "word": "sendiri",
+        "start": 20.573,
+        "end": 21.172
+      }
+    ],
+    "heard": "Namun di pos radar puncak bukit, dua prajurit melihat gelombang sinyal raksasa mendekat. Mereka melapor ke markas, tapi komandan mengira itu cuma pesawat Amerika sendiri.",
+    "contiguous": true
+  },
+  "b2": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 9.622,
+    "words": [
+      {
+        "word": "Padahal",
+        "start": 22.057,
+        "end": 22.448
+      },
+      {
+        "word": "di",
+        "start": 22.448,
+        "end": 22.526
+      },
+      {
+        "word": "balik",
+        "start": 22.526,
+        "end": 22.747
+      },
+      {
+        "word": "awan",
+        "start": 22.747,
+        "end": 23.255
+      },
+      {
+        "word": "tiga",
+        "start": 23.581,
+        "end": 23.802
+      },
+      {
+        "word": "ratus",
+        "start": 23.802,
+        "end": 24.089
+      },
+      {
+        "word": "lima",
+        "start": 24.089,
+        "end": 24.258
+      },
+      {
+        "word": "puluh",
+        "start": 24.258,
+        "end": 24.427
+      },
+      {
+        "word": "tiga",
+        "start": 24.427,
+        "end": 24.648
+      },
+      {
+        "word": "pesawat",
+        "start": 24.648,
+        "end": 25.026
+      },
+      {
+        "word": "tempur",
+        "start": 25.026,
+        "end": 25.26
+      },
+      {
+        "word": "Jepang",
+        "start": 25.26,
+        "end": 25.625
+      },
+      {
+        "word": "sudah",
+        "start": 25.625,
+        "end": 25.872
+      },
+      {
+        "word": "terbang",
+        "start": 25.872,
+        "end": 26.224
+      },
+      {
+        "word": "menuju",
+        "start": 26.224,
+        "end": 26.602
+      },
+      {
+        "word": "pulau",
+        "start": 26.602,
+        "end": 26.875
+      },
+      {
+        "word": "Oahu",
+        "start": 26.875,
+        "end": 27.448
+      },
+      {
+        "word": "Operasi",
+        "start": 28.319,
+        "end": 28.775
+      },
+      {
+        "word": "rahasia",
+        "start": 28.775,
+        "end": 29.114
+      },
+      {
+        "word": "itu",
+        "start": 29.114,
+        "end": 29.387
+      },
+      {
+        "word": "dipimpin",
+        "start": 29.387,
+        "end": 29.791
+      },
+      {
+        "word": "langsung",
+        "start": 29.791,
+        "end": 30.155
+      },
+      {
+        "word": "oleh",
+        "start": 30.155,
+        "end": 30.351
+      },
+      {
+        "word": "Laksamana",
+        "start": 30.351,
+        "end": 30.897
+      },
+      {
+        "word": "Yamamoto",
+        "start": 30.897,
+        "end": 31.679
+      }
+    ],
+    "heard": "Padahal di balik awan, 353 pesawat tempur Jepang sudah terbang menuju pulau Oahu. Operasi rahasia itu dipimpin langsung oleh Laksamana Yamamoto.",
+    "contiguous": true
+  },
+  "b3": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 10.858,
+    "words": [
+      {
+        "word": "Tepat",
+        "start": 32.565,
+        "end": 32.812
+      },
+      {
+        "word": "pukul",
+        "start": 32.812,
+        "end": 33.047
+      },
+      {
+        "word": "tujuh",
+        "start": 33.047,
+        "end": 33.398
+      },
+      {
+        "word": "lewat",
+        "start": 33.398,
+        "end": 33.646
+      },
+      {
+        "word": "lima",
+        "start": 33.646,
+        "end": 33.841
+      },
+      {
+        "word": "puluh",
+        "start": 33.841,
+        "end": 34.036
+      },
+      {
+        "word": "lima",
+        "start": 34.036,
+        "end": 34.219
+      },
+      {
+        "word": "menit",
+        "start": 34.219,
+        "end": 34.453
+      },
+      {
+        "word": "pagi",
+        "start": 34.453,
+        "end": 35.0
+      },
+      {
+        "word": "suara",
+        "start": 35.312,
+        "end": 35.586
+      },
+      {
+        "word": "mesin",
+        "start": 35.586,
+        "end": 35.846
+      },
+      {
+        "word": "pesawat",
+        "start": 35.846,
+        "end": 36.263
+      },
+      {
+        "word": "meraung",
+        "start": 36.263,
+        "end": 36.562
+      },
+      {
+        "word": "membelah",
+        "start": 36.562,
+        "end": 36.849
+      },
+      {
+        "word": "langit",
+        "start": 36.849,
+        "end": 37.357
+      },
+      {
+        "word": "Sandi",
+        "start": 38.228,
+        "end": 38.593
+      },
+      {
+        "word": "Tora",
+        "start": 38.593,
+        "end": 39.14
+      },
+      {
+        "word": "Tora",
+        "start": 39.413,
+        "end": 39.986
+      },
+      {
+        "word": "Tora",
+        "start": 40.259,
+        "end": 40.507
+      },
+      {
+        "word": "diteriakkan",
+        "start": 40.507,
+        "end": 41.249
+      },
+      {
+        "word": "tanda",
+        "start": 41.561,
+        "end": 41.835
+      },
+      {
+        "word": "serangan",
+        "start": 41.835,
+        "end": 42.186
+      },
+      {
+        "word": "mendadak",
+        "start": 42.186,
+        "end": 42.577
+      },
+      {
+        "word": "telah",
+        "start": 42.577,
+        "end": 42.785
+      },
+      {
+        "word": "dimulai",
+        "start": 42.785,
+        "end": 43.423
+      }
+    ],
+    "heard": "Tepat pukul 07.55 pagi, suara mesin pesawat meraung membelah langit. Sandi Tora! Tora! Tora! diteriakkan, tanda serangan mendadak telah dimulai.",
+    "contiguous": true
+  },
+  "b4": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 9.923,
+    "words": [
+      {
+        "word": "Pesawat",
+        "start": 44.296,
+        "end": 44.686
+      },
+      {
+        "word": "pengebom",
+        "start": 44.686,
+        "end": 45.09
+      },
+      {
+        "word": "menukik",
+        "start": 45.09,
+        "end": 45.429
+      },
+      {
+        "word": "rendah",
+        "start": 45.429,
+        "end": 45.767
+      },
+      {
+        "word": "di",
+        "start": 45.767,
+        "end": 45.871
+      },
+      {
+        "word": "atas",
+        "start": 45.871,
+        "end": 46.132
+      },
+      {
+        "word": "pelabuhan",
+        "start": 46.132,
+        "end": 46.874
+      },
+      {
+        "word": "Torpedo",
+        "start": 47.76,
+        "end": 48.19
+      },
+      {
+        "word": "dilepaskan",
+        "start": 48.19,
+        "end": 48.737
+      },
+      {
+        "word": "ke",
+        "start": 48.737,
+        "end": 48.802
+      },
+      {
+        "word": "dalam",
+        "start": 48.802,
+        "end": 49.023
+      },
+      {
+        "word": "air",
+        "start": 49.023,
+        "end": 49.518
+      },
+      {
+        "word": "meluncur",
+        "start": 49.818,
+        "end": 50.221
+      },
+      {
+        "word": "cepat",
+        "start": 50.221,
+        "end": 50.482
+      },
+      {
+        "word": "menghantam",
+        "start": 50.482,
+        "end": 50.911
+      },
+      {
+        "word": "lambung",
+        "start": 50.911,
+        "end": 51.25
+      },
+      {
+        "word": "kapal",
+        "start": 51.25,
+        "end": 51.523
+      },
+      {
+        "word": "perang",
+        "start": 51.523,
+        "end": 51.758
+      },
+      {
+        "word": "USS",
+        "start": 51.758,
+        "end": 52.201
+      },
+      {
+        "word": "Oklahoma",
+        "start": 52.201,
+        "end": 52.799
+      },
+      {
+        "word": "hingga",
+        "start": 52.8,
+        "end": 53.099
+      },
+      {
+        "word": "miring",
+        "start": 53.099,
+        "end": 53.437
+      },
+      {
+        "word": "dan",
+        "start": 53.438,
+        "end": 53.607
+      },
+      {
+        "word": "tenggelam",
+        "start": 53.607,
+        "end": 54.219
+      }
+    ],
+    "heard": "Pesawat pengebom menukik rendah di atas pelabuhan. Torpedo dilepaskan ke dalam air, meluncur cepat menghantam lambung kapal perang USS Oklahoma hingga miring dan tenggelam.",
+    "contiguous": true
+  },
+  "b5": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 11.159,
+    "words": [
+      {
+        "word": "Tak",
+        "start": 55.104,
+        "end": 55.221
+      },
+      {
+        "word": "lama",
+        "start": 55.221,
+        "end": 55.404
+      },
+      {
+        "word": "kemudian",
+        "start": 55.404,
+        "end": 56.068
+      },
+      {
+        "word": "sebuah",
+        "start": 56.367,
+        "end": 56.745
+      },
+      {
+        "word": "bom",
+        "start": 56.745,
+        "end": 56.927
+      },
+      {
+        "word": "penembus",
+        "start": 56.927,
+        "end": 57.266
+      },
+      {
+        "word": "baja",
+        "start": 57.266,
+        "end": 57.604
+      },
+      {
+        "word": "jatuh",
+        "start": 57.604,
+        "end": 57.917
+      },
+      {
+        "word": "tepat",
+        "start": 57.917,
+        "end": 58.216
+      },
+      {
+        "word": "mengenai",
+        "start": 58.216,
+        "end": 58.568
+      },
+      {
+        "word": "gudang",
+        "start": 58.568,
+        "end": 58.867
+      },
+      {
+        "word": "amunisi",
+        "start": 58.867,
+        "end": 59.31
+      },
+      {
+        "word": "USS",
+        "start": 59.31,
+        "end": 59.792
+      },
+      {
+        "word": "Arizona",
+        "start": 59.792,
+        "end": 60.508
+      },
+      {
+        "word": "Ledakan",
+        "start": 61.393,
+        "end": 61.823
+      },
+      {
+        "word": "dahsyat",
+        "start": 61.823,
+        "end": 62.174
+      },
+      {
+        "word": "mengguncang",
+        "start": 62.175,
+        "end": 62.591
+      },
+      {
+        "word": "pelabuhan",
+        "start": 62.591,
+        "end": 63.268
+      },
+      {
+        "word": "menewaskan",
+        "start": 63.607,
+        "end": 64.154
+      },
+      {
+        "word": "lebih",
+        "start": 64.154,
+        "end": 64.427
+      },
+      {
+        "word": "dari",
+        "start": 64.427,
+        "end": 64.609
+      },
+      {
+        "word": "seribu",
+        "start": 64.609,
+        "end": 64.935
+      },
+      {
+        "word": "seratus",
+        "start": 64.935,
+        "end": 65.286
+      },
+      {
+        "word": "pelaut",
+        "start": 65.286,
+        "end": 65.586
+      },
+      {
+        "word": "seketika",
+        "start": 65.586,
+        "end": 66.263
+      }
+    ],
+    "heard": "Tak lama kemudian, sebuah bom penembus baja jatuh tepat mengenai gudang amunisi USS Arizona. Ledakan dahsyat mengguncang pelabuhan, menewaskan lebih dari 1.100 pelaut seketika.",
+    "contiguous": true
+  },
+  "b6": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 10.665,
+    "words": [
+      {
+        "word": "Di",
+        "start": 67.134,
+        "end": 67.304
+      },
+      {
+        "word": "lapangan",
+        "start": 67.304,
+        "end": 67.616
+      },
+      {
+        "word": "udara",
+        "start": 67.616,
+        "end": 68.215
+      },
+      {
+        "word": "pesawat",
+        "start": 68.541,
+        "end": 68.905
+      },
+      {
+        "word": "tempur",
+        "start": 68.905,
+        "end": 69.114
+      },
+      {
+        "word": "Amerika",
+        "start": 69.114,
+        "end": 69.504
+      },
+      {
+        "word": "yang",
+        "start": 69.504,
+        "end": 69.647
+      },
+      {
+        "word": "diparkir",
+        "start": 69.647,
+        "end": 70.064
+      },
+      {
+        "word": "berjejer",
+        "start": 70.064,
+        "end": 70.572
+      },
+      {
+        "word": "rapat",
+        "start": 70.572,
+        "end": 70.91
+      },
+      {
+        "word": "ikut",
+        "start": 70.91,
+        "end": 71.197
+      },
+      {
+        "word": "dihujani",
+        "start": 71.197,
+        "end": 71.653
+      },
+      {
+        "word": "peluru",
+        "start": 71.653,
+        "end": 72.239
+      },
+      {
+        "word": "Para",
+        "start": 73.125,
+        "end": 73.307
+      },
+      {
+        "word": "pilot",
+        "start": 73.307,
+        "end": 73.581
+      },
+      {
+        "word": "berlarian",
+        "start": 73.581,
+        "end": 74.01
+      },
+      {
+        "word": "panik",
+        "start": 74.01,
+        "end": 74.323
+      },
+      {
+        "word": "menuju",
+        "start": 74.323,
+        "end": 74.635
+      },
+      {
+        "word": "hanggar",
+        "start": 74.635,
+        "end": 75.208
+      },
+      {
+        "word": "mencoba",
+        "start": 75.508,
+        "end": 75.911
+      },
+      {
+        "word": "menyelamatkan",
+        "start": 75.911,
+        "end": 76.458
+      },
+      {
+        "word": "pesawat",
+        "start": 76.458,
+        "end": 76.914
+      },
+      {
+        "word": "yang",
+        "start": 76.914,
+        "end": 77.057
+      },
+      {
+        "word": "masih",
+        "start": 77.057,
+        "end": 77.305
+      },
+      {
+        "word": "utuh",
+        "start": 77.305,
+        "end": 77.799
+      }
+    ],
+    "heard": "Di lapangan udara, pesawat tempur Amerika yang diparkir berjejer rapat ikut dihujani peluru. Para pilot berlarian panik menuju hanggar, mencoba menyelamatkan pesawat yang masih utuh.",
+    "contiguous": true
+  },
+  "b7": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 8.959,
+    "words": [
+      {
+        "word": "Beberapa",
+        "start": 78.671,
+        "end": 79.153
+      },
+      {
+        "word": "pilot",
+        "start": 79.153,
+        "end": 79.426
+      },
+      {
+        "word": "nekat",
+        "start": 79.426,
+        "end": 79.66
+      },
+      {
+        "word": "lepas",
+        "start": 79.66,
+        "end": 79.947
+      },
+      {
+        "word": "landas",
+        "start": 79.947,
+        "end": 80.377
+      },
+      {
+        "word": "di",
+        "start": 80.377,
+        "end": 80.481
+      },
+      {
+        "word": "tengah",
+        "start": 80.481,
+        "end": 80.715
+      },
+      {
+        "word": "kepulan",
+        "start": 80.715,
+        "end": 81.054
+      },
+      {
+        "word": "asap",
+        "start": 81.054,
+        "end": 81.34
+      },
+      {
+        "word": "hitam",
+        "start": 81.34,
+        "end": 81.887
+      },
+      {
+        "word": "Pertempuran",
+        "start": 82.773,
+        "end": 83.229
+      },
+      {
+        "word": "sengit",
+        "start": 83.229,
+        "end": 83.49
+      },
+      {
+        "word": "terjadi",
+        "start": 83.49,
+        "end": 83.867
+      },
+      {
+        "word": "di",
+        "start": 83.867,
+        "end": 83.945
+      },
+      {
+        "word": "udara",
+        "start": 83.945,
+        "end": 84.57
+      },
+      {
+        "word": "sementara",
+        "start": 84.87,
+        "end": 85.326
+      },
+      {
+        "word": "meriam",
+        "start": 85.326,
+        "end": 85.651
+      },
+      {
+        "word": "kapal",
+        "start": 85.651,
+        "end": 85.964
+      },
+      {
+        "word": "terus",
+        "start": 85.964,
+        "end": 86.224
+      },
+      {
+        "word": "menembak",
+        "start": 86.224,
+        "end": 86.562
+      },
+      {
+        "word": "balik",
+        "start": 86.562,
+        "end": 86.888
+      },
+      {
+        "word": "dari",
+        "start": 86.888,
+        "end": 87.083
+      },
+      {
+        "word": "bawah",
+        "start": 87.083,
+        "end": 87.63
+      }
+    ],
+    "heard": "Beberapa pilot nekat lepas landas di tengah kepulan asap hitam. Pertempuran sengit terjadi di udara, sementara meriam kapal terus menembak balik dari bawah.",
+    "contiguous": true
+  },
+  "b8": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 9.727,
+    "words": [
+      {
+        "word": "Serangan",
+        "start": 88.502,
+        "end": 88.879
+      },
+      {
+        "word": "itu",
+        "start": 88.879,
+        "end": 89.153
+      },
+      {
+        "word": "berlangsung",
+        "start": 89.153,
+        "end": 89.66
+      },
+      {
+        "word": "hampir",
+        "start": 89.66,
+        "end": 90.012
+      },
+      {
+        "word": "dua",
+        "start": 90.012,
+        "end": 90.22
+      },
+      {
+        "word": "jam",
+        "start": 90.22,
+        "end": 90.689
+      },
+      {
+        "word": "Sembilan",
+        "start": 91.576,
+        "end": 91.953
+      },
+      {
+        "word": "belas",
+        "start": 91.953,
+        "end": 92.148
+      },
+      {
+        "word": "kapal",
+        "start": 92.148,
+        "end": 92.409
+      },
+      {
+        "word": "rusak",
+        "start": 92.409,
+        "end": 92.734
+      },
+      {
+        "word": "atau",
+        "start": 92.734,
+        "end": 92.943
+      },
+      {
+        "word": "hancur",
+        "start": 92.943,
+        "end": 93.529
+      },
+      {
+        "word": "ratusan",
+        "start": 93.802,
+        "end": 94.258
+      },
+      {
+        "word": "pesawat",
+        "start": 94.258,
+        "end": 94.609
+      },
+      {
+        "word": "musnah",
+        "start": 94.609,
+        "end": 95.156
+      },
+      {
+        "word": "dan",
+        "start": 95.443,
+        "end": 95.651
+      },
+      {
+        "word": "lebih",
+        "start": 95.651,
+        "end": 95.898
+      },
+      {
+        "word": "dari",
+        "start": 95.898,
+        "end": 96.081
+      },
+      {
+        "word": "dua",
+        "start": 96.081,
+        "end": 96.263
+      },
+      {
+        "word": "ribu",
+        "start": 96.263,
+        "end": 96.445
+      },
+      {
+        "word": "empat",
+        "start": 96.445,
+        "end": 96.68
+      },
+      {
+        "word": "ratus",
+        "start": 96.68,
+        "end": 96.992
+      },
+      {
+        "word": "warga",
+        "start": 96.992,
+        "end": 97.305
+      },
+      {
+        "word": "Amerika",
+        "start": 97.305,
+        "end": 97.682
+      },
+      {
+        "word": "gugur",
+        "start": 97.682,
+        "end": 98.229
+      }
+    ],
+    "heard": "Serangan itu berlangsung hampir dua jam. 19 kapal rusak atau hancur, ratusan pesawat musnah, dan lebih dari 2.400 warga Amerika gugur.",
+    "contiguous": true
+  },
+  "b9": {
+    "file": "vo-full.wav",
+    "offset": 0.0,
+    "duration": 10.259,
+    "words": [
+      {
+        "word": "Keesokan",
+        "start": 99.115,
+        "end": 99.531
+      },
+      {
+        "word": "harinya",
+        "start": 99.531,
+        "end": 100.143
+      },
+      {
+        "word": "Presiden",
+        "start": 100.456,
+        "end": 100.885
+      },
+      {
+        "word": "Roosevelt",
+        "start": 100.885,
+        "end": 101.38
+      },
+      {
+        "word": "berpidato",
+        "start": 101.38,
+        "end": 101.888
+      },
+      {
+        "word": "di",
+        "start": 101.888,
+        "end": 101.966
+      },
+      {
+        "word": "depan",
+        "start": 101.966,
+        "end": 102.214
+      },
+      {
+        "word": "kongres",
+        "start": 102.214,
+        "end": 102.656
+      },
+      {
+        "word": "dan",
+        "start": 102.656,
+        "end": 102.826
+      },
+      {
+        "word": "menyebut",
+        "start": 102.826,
+        "end": 103.164
+      },
+      {
+        "word": "hari",
+        "start": 103.164,
+        "end": 103.32
+      },
+      {
+        "word": "itu",
+        "start": 103.32,
+        "end": 103.581
+      },
+      {
+        "word": "sebagai",
+        "start": 103.581,
+        "end": 103.919
+      },
+      {
+        "word": "tanggal",
+        "start": 103.919,
+        "end": 104.297
+      },
+      {
+        "word": "yang",
+        "start": 104.297,
+        "end": 104.44
+      },
+      {
+        "word": "akan",
+        "start": 104.44,
+        "end": 104.648
+      },
+      {
+        "word": "dikenang",
+        "start": 104.648,
+        "end": 105.013
+      },
+      {
+        "word": "dalam",
+        "start": 105.013,
+        "end": 105.273
+      },
+      {
+        "word": "kehinaan",
+        "start": 105.273,
+        "end": 105.99
+      },
+      {
+        "word": "Amerika",
+        "start": 106.861,
+        "end": 107.317
+      },
+      {
+        "word": "pun",
+        "start": 107.317,
+        "end": 107.564
+      },
+      {
+        "word": "resmi",
+        "start": 107.564,
+        "end": 107.824
+      },
+      {
+        "word": "terjun",
+        "start": 107.825,
+        "end": 108.241
+      },
+      {
+        "word": "ke",
+        "start": 108.241,
+        "end": 108.319
+      },
+      {
+        "word": "Perang",
+        "start": 108.319,
+        "end": 108.567
+      },
+      {
+        "word": "Dunia",
+        "start": 108.567,
+        "end": 108.814
+      },
+      {
+        "word": "Kedua",
+        "start": 108.814,
+        "end": 109.374
+      }
+    ],
+    "heard": "Keesokan harinya, Presiden Roosevelt berpidato dan menyebut hari itu sebagai tanggal yang akan dikenang dalam kehinaan. Amerika pun resmi terjun ke Perang Dunia Kedua.",
+    "contiguous": true
+  }
+}

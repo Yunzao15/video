@@ -1,0 +1,11 @@
+/* 10-Scene Stickman Pearl Harbor 1941 styling */
+.ph-svg{display:block;width:100%;height:100%;background:#0c111a}
+.sm-halo{fill:none;stroke:#090b10;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.sm-limb{fill:none;stroke:#f4f6fb;stroke-width:6.2;stroke-linecap:round;stroke-linejoin:round}
+.sm-head{fill:#f4f6fb;stroke:#090b10;stroke-width:3}
+.sm-eye{fill:#090b10}
+.sm-comic{font:900 30px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;fill:#ffe259;stroke:#090b10;stroke-width:5;paint-order:stroke fill}
+.sm-comic.danger{fill:#ff4d3b}
+.ph-smoke{fill:#181b22;opacity:0.75}
+.ph-fire{fill:#ff6b2b}
+.ph-fire-core{fill:#ffe885}
